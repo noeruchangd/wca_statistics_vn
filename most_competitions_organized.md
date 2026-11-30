@@ -4,7 +4,7 @@
 
 | # | Organized | Person |
 | ---: | ---: | :--- |
-| 1 | 19 | Hiệp hội Rubik Việt Nam |
+| 1 | 20 | Hiệp hội Rubik Việt Nam |
 | 2 | 17 | [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) |
 | 3 | 16 | [Toan Do Cong](https://www.worldcubeassociation.org/persons/2010CONG02) |
 | 4 | 10 | [Nguyễn Mạnh Hưng](https://www.worldcubeassociation.org/persons/2018HUNG11) |
