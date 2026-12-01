@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Competition
@@ -36,15 +36,15 @@
 | 2 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | **1917** | 1930 |
 | 3 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | **1612** | 1648 |
 | 4 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) | **1593** | 1641 |
-| 5 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | **1338** | 1419 |
+| 5 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | **1397** | 1479 |
 | 6 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | **1261** | 1265 |
-| 7 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | **1223** | 1251 |
-| 8 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | **1215** | 1251 |
-| 9 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1193** | 1263 |
+| 7 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1252** | 1323 |
+| 8 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | **1223** | 1251 |
+| 9 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | **1215** | 1251 |
 | 10 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) | **1085** | 1097 |
 | 11 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | **1077** | 1108 |
 | 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **930** | 938 |
-| 13 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **860** | 901 |
+| 13 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **919** | 961 |
 | 14 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | **844** | 860 |
 | 15 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **835** | 843 |
 | 16 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | **820** | 853 |
@@ -58,7 +58,7 @@
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
 | 1 | 2024 | **27794** | 28805 |
-| 2 | 2026 | **22271** | 23274 |
+| 2 | 2026 | **23841** | 24888 |
 | 3 | 2025 | **17349** | 18066 |
 | 4 | 2023 | **15710** | 16203 |
 | 5 | 2022 | **14897** | 15268 |
@@ -80,13 +80,13 @@
 
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
-| 1 | 3x3x3 Cube | **50971** | 51991 |
-| 2 | 2x2x2 Cube | **26691** | 27392 |
+| 1 | 3x3x3 Cube | **51493** | 52525 |
+| 2 | 2x2x2 Cube | **27151** | 27862 |
 | 3 | 4x4x4 Cube | **16385** | 16841 |
-| 4 | 3x3x3 One-Handed | **15511** | 15914 |
-| 5 | Pyraminx | **9518** | 9773 |
+| 4 | 3x3x3 One-Handed | **15728** | 16138 |
+| 5 | Pyraminx | **9725** | 9988 |
 | 6 | 5x5x5 Cube | **8115** | 8311 |
-| 7 | Skewb | **6803** | 6996 |
+| 7 | Skewb | **6965** | 7161 |
 | 8 | Clock | **2557** | 2970 |
 | 9 | Megaminx | **2473** | 2555 |
 | 10 | Square-1 | **1804** | 1881 |
@@ -94,7 +94,7 @@
 | 12 | 7x7x7 Cube | **1362** | 1409 |
 | 13 | 3x3x3 Blindfolded | **561** | 1628 |
 | 14 | Magic | **544** | 618 |
-| 15 | 3x3x3 Fewest Moves | **268** | 377 |
+| 15 | 3x3x3 Fewest Moves | **270** | 383 |
 | 16 | Master Magic | **143** | 150 |
 | 17 | 3x3x3 Multi-Blind | **40** | 65 |
 | 18 | 3x3x3 With Feet | **35** | 47 |

@@ -1,7 +1,7 @@
 ## Longest competitions path
 
 *Note: Calculated as the sum of direct distance between subsequent competitions.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 | # | Person | Distance |
 | ---: | :--- | ---: |
@@ -98,7 +98,7 @@
 | 91 | [Ngô Minh Đức](https://www.worldcubeassociation.org/persons/2019DUCN01) | 2 391 km |
 | 92 | [Nguyễn An Phong](https://www.worldcubeassociation.org/persons/2018PHON02) | 2 390 km |
 | 93 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 2 390 km |
-| 94 | [Mai Đức Nghĩa](https://www.worldcubeassociation.org/persons/2022NGHI01) | 2 371 km |
+| 94 | [Mai Đức Nghĩa](https://www.worldcubeassociation.org/persons/2022NGHI01) | 2 377 km |
 | 95 | [Nguyễn Quốc Nam](https://www.worldcubeassociation.org/persons/2019NAMN01) | 2 354 km |
 | 96 | [Nguyễn Anh Khôi](https://www.worldcubeassociation.org/persons/2020KHOI01) | 2 348 km |
 | 97 | [Hồ Phú Nhật](https://www.worldcubeassociation.org/persons/2023NHAT01) | 2 345 km |
@@ -120,91 +120,91 @@
 | 113 | [Thái Thiện Nhân](https://www.worldcubeassociation.org/persons/2026NHAN01) | 2 280 km |
 | 114 | [Nguyễn Huỳnh Đức](https://www.worldcubeassociation.org/persons/2011AACN01) | 2 207 km |
 | 115 | [Trần Hoàng Giang](https://www.worldcubeassociation.org/persons/2025GIAN03) | 2 205 km |
-| 116 | [Nguyễn Huy Hoàng](https://www.worldcubeassociation.org/persons/2016HOAN12) | 2 079 km |
-| 117 | [Lê Hải Ninh](https://www.worldcubeassociation.org/persons/2010LEHA01) | 2 006 km |
-| 118 | [Nguyễn Duy Cương](https://www.worldcubeassociation.org/persons/2010NGUY26) | 1 996 km |
-| 119 | [Lê Anh Tú](https://www.worldcubeassociation.org/persons/2018TULE01) | 1 848 km |
-| 120 | [Khang Tran](https://www.worldcubeassociation.org/persons/2016TRAN09) | 1 829 km |
-| 121 | [Nguyễn Hữu Thông](https://www.worldcubeassociation.org/persons/2017THON01) | 1 781 km |
-| 122 | [Ho Lam Le](https://www.worldcubeassociation.org/persons/2023LEHO01) | 1 765 km |
-| 123 | [Viet Hoang Nguyen](https://www.worldcubeassociation.org/persons/2019NGUY14) | 1 639 km |
-| 124 | [Nguyễn Viết Duy](https://www.worldcubeassociation.org/persons/2018DUYN02) | 1 613 km |
-| 125 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | 1 530 km |
-| 126 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 1 511 km |
-| 127 | [Ngô Minh Khang](https://www.worldcubeassociation.org/persons/2022KHAN72) | 1 481 km |
-| 128 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | 1 322 km |
-| 129 | [Đinh Hữu Phúc](https://www.worldcubeassociation.org/persons/2022PHUC01) | 1 259 km |
-| 130 | [Phạm Chiêu Minh](https://www.worldcubeassociation.org/persons/2016MINH12) | 1 237 km |
-| 131 | [Trần Duy Lợi](https://www.worldcubeassociation.org/persons/2017LOIT01) | 1 190 km |
-| 132 | [Trương Quí Bảo](https://www.worldcubeassociation.org/persons/2019BAOT01) | 1 185 km |
-| 133 | [Huỳnh Tấn Đức](https://www.worldcubeassociation.org/persons/2022DUCH01) | 1 185 km |
-| 134 | [Thái Bảo Long](https://www.worldcubeassociation.org/persons/2022LONG10) | 1 185 km |
-| 135 | [Bùi Trương Nhật Huy](https://www.worldcubeassociation.org/persons/2022HUYB02) | 1 178 km |
-| 136 | [Phạm Trương Phát](https://www.worldcubeassociation.org/persons/2022PHAT01) | 1 175 km |
-| 137 | [Nguyễn Đức Thịnh](https://www.worldcubeassociation.org/persons/2024THIN02) | 1 169 km |
-| 138 | [Vũ Phúc Bảo Long](https://www.worldcubeassociation.org/persons/2024LONG11) | 1 162 km |
-| 139 | [Vũ Phúc Hưng](https://www.worldcubeassociation.org/persons/2024HUNG08) | 1 162 km |
-| 140 | [Tạ Quang Dũng](https://www.worldcubeassociation.org/persons/2022DUNG05) | 1 160 km |
-| 141 | [Lưu Hoàng Bảo](https://www.worldcubeassociation.org/persons/2019BAOL02) | 1 159 km |
-| 142 | [Nguyễn Phước Bảo Châu](https://www.worldcubeassociation.org/persons/2024CHAU05) | 1 158 km |
-| 143 | [Đỗ Vũ Minh](https://www.worldcubeassociation.org/persons/2018MINH01) | 1 157 km |
-| 144 | [Trần Lệnh Thiếu Long](https://www.worldcubeassociation.org/persons/2019LONG13) | 1 156 km |
-| 145 | [Vũ Minh Hiển](https://www.worldcubeassociation.org/persons/2017HIEN03) | 1 154 km |
-| 146 | [Nguyễn Phong](https://www.worldcubeassociation.org/persons/2022PHON10) | 1 149 km |
-| 147 | [Nguyễn Khánh Toàn](https://www.worldcubeassociation.org/persons/2025TOAN01) | 1 149 km |
-| 148 | [Nguyễn Hoàng Khôi Nguyên](https://www.worldcubeassociation.org/persons/2022NGUY25) | 1 148 km |
-| 149 | [Trần Minh Quân](https://www.worldcubeassociation.org/persons/2010TRAN11) | 1 147 km |
-| 150 | [Nguyễn Ngọc Hải](https://www.worldcubeassociation.org/persons/2014HING01) | 1 147 km |
-| 151 | [Nguyễn Minh Nhật](https://www.worldcubeassociation.org/persons/2022NHAT03) | 1 146 km |
-| 152 | [Nguyễn Echemendia Tuấn Anh](https://www.worldcubeassociation.org/persons/2019ANHN05) | 1 144 km |
-| 153 | [Võ Tín Nghĩa](https://www.worldcubeassociation.org/persons/2012NGHA01) | 1 143 km |
-| 154 | [Ngô Quang Hải](https://www.worldcubeassociation.org/persons/2022HAIN02) | 1 142 km |
-| 155 | [Nguyễn Nhật Minh](https://www.worldcubeassociation.org/persons/2022MINH09) | 1 142 km |
-| 156 | [Đặng Hoàng Kiên](https://www.worldcubeassociation.org/persons/2024KIEN01) | 1 142 km |
-| 157 | [Hoàng Hiển Long](https://www.worldcubeassociation.org/persons/2023LONG18) | 1 139 km |
-| 158 | [Trần Thiệu Phong](https://www.worldcubeassociation.org/persons/2025PHON05) | 1 138 km |
-| 159 | [Nguyễn Bá Thành](https://www.worldcubeassociation.org/persons/2026THAN02) | 1 138 km |
-| 160 | [Nguyễn Nguyên Hoàng](https://www.worldcubeassociation.org/persons/2024HOAN06) | 1 136 km |
-| 161 | [Đỗ Quang Minh](https://www.worldcubeassociation.org/persons/2020MINH12) | 973 km |
-| 162 | [Phong Hoang](https://www.worldcubeassociation.org/persons/2023HOAN07) | 894 km |
-| 163 | [Khanh Do](https://www.worldcubeassociation.org/persons/2022DOKH01) | 767 km |
-| 164 | [Nguyễn Hùng Khánh](https://www.worldcubeassociation.org/persons/2018KHAN34) | 747 km |
-| 165 | [Đỗ Phương Thảo](https://www.worldcubeassociation.org/persons/2023THAO01) | 746 km |
-| 166 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) | 744 km |
-| 167 | [Shin Nguyen](https://www.worldcubeassociation.org/persons/2024NGUY44) | 645 km |
-| 168 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) | 635 km |
-| 169 | [Phạm Thuý Huyền](https://www.worldcubeassociation.org/persons/2018HUYE01) | 624 km |
-| 170 | [Kiều Gia Thịnh](https://www.worldcubeassociation.org/persons/2018THIN02) | 620 km |
-| 171 | [Lưu Vũ Thái Linh](https://www.worldcubeassociation.org/persons/2018LINH11) | 614 km |
-| 172 | [Phan Lê Thanh Hùng](https://www.worldcubeassociation.org/persons/2019HUNG11) | 614 km |
-| 173 | [Trần Ngọc Sang](https://www.worldcubeassociation.org/persons/2022SANG07) | 614 km |
-| 174 | [Nguyễn Quốc Khánh](https://www.worldcubeassociation.org/persons/2022KHAN38) | 611 km |
-| 175 | [Đoàn Khánh Lâm](https://www.worldcubeassociation.org/persons/2022LAMD01) | 608 km |
-| 176 | [Trương Hoàng Chí Anh](https://www.worldcubeassociation.org/persons/2022ANHT01) | 608 km |
-| 177 | [Đỗ Thành Nhật Luân](https://www.worldcubeassociation.org/persons/2022LUAN01) | 607 km |
-| 178 | [Nguyễn Khoa Điền](https://www.worldcubeassociation.org/persons/2022DIEN01) | 606 km |
-| 179 | [Nguyễn Văn Nghĩa](https://www.worldcubeassociation.org/persons/2018NGHI02) | 603 km |
-| 180 | [Nguyễn Tăng Phát](https://www.worldcubeassociation.org/persons/2018PHAT01) | 540 km |
-| 181 | [Nguyen Quang Huy](https://www.worldcubeassociation.org/persons/2017HUYN10) | 535 km |
-| 182 | [Vo Nhu Vinh Khang](https://www.worldcubeassociation.org/persons/2022KHAN03) | 516 km |
-| 183 | [Hung Lam Tran](https://www.worldcubeassociation.org/persons/2026TRAN07) | 452 km |
-| 184 | [Quan Tran](https://www.worldcubeassociation.org/persons/2025TRAN02) | 393 km |
-| 185 | [Minh Phuc Anh Martin Tran](https://www.worldcubeassociation.org/persons/2023TRAN32) | 358 km |
-| 186 | [Vu Nguyen](https://www.worldcubeassociation.org/persons/2024NGUY45) | 357 km |
-| 187 | [Lê Văn Tuấn](https://www.worldcubeassociation.org/persons/2018TUAN01) | 314 km |
-| 188 | [Minh Huynh](https://www.worldcubeassociation.org/persons/2023HUYN06) | 299 km |
-| 189 | [Nguyễn Chánh Bá](https://www.worldcubeassociation.org/persons/2013BANG01) | 266 km |
-| 190 | [Lê Gia Bảo](https://www.worldcubeassociation.org/persons/2017BAOL02) | 266 km |
-| 191 | [Dư Tiến Công](https://www.worldcubeassociation.org/persons/2018CONG02) | 266 km |
-| 192 | [Nguyễn Phúc Sơn](https://www.worldcubeassociation.org/persons/2018SONN04) | 266 km |
-| 193 | [Trần Minh Quân](https://www.worldcubeassociation.org/persons/2018QUAN18) | 266 km |
-| 194 | [Trần Tuấn Kiệt](https://www.worldcubeassociation.org/persons/2017KIET03) | 261 km |
-| 195 | [Duc Do](https://www.worldcubeassociation.org/persons/2025DODU01) | 231 km |
-| 196 | [Si Huy Tran](https://www.worldcubeassociation.org/persons/2026TRAN17) | 222 km |
-| 197 | [Khuong Vu](https://www.worldcubeassociation.org/persons/2024VUKH01) | 206 km |
-| 198 | [Thanh Trinh](https://www.worldcubeassociation.org/persons/2026TRIN01) | 198 km |
-| 199 | [Tưởng Phi Anh](https://www.worldcubeassociation.org/persons/2018ANHT03) | 175 km |
-| 200 | [Han-Elliot Phan](https://www.worldcubeassociation.org/persons/2024PHAN09) | 125 km |
+| 116 | [Nguyen Thai Minh](https://www.worldcubeassociation.org/persons/2026MINH15) | 2 200 km |
+| 117 | [Nguyễn Huy Hoàng](https://www.worldcubeassociation.org/persons/2016HOAN12) | 2 079 km |
+| 118 | [Lê Hải Ninh](https://www.worldcubeassociation.org/persons/2010LEHA01) | 2 006 km |
+| 119 | [Nguyễn Duy Cương](https://www.worldcubeassociation.org/persons/2010NGUY26) | 1 996 km |
+| 120 | [Lê Anh Tú](https://www.worldcubeassociation.org/persons/2018TULE01) | 1 848 km |
+| 121 | [Khang Tran](https://www.worldcubeassociation.org/persons/2016TRAN09) | 1 829 km |
+| 122 | [Nguyễn Hữu Thông](https://www.worldcubeassociation.org/persons/2017THON01) | 1 781 km |
+| 123 | [Ho Lam Le](https://www.worldcubeassociation.org/persons/2023LEHO01) | 1 765 km |
+| 124 | [Viet Hoang Nguyen](https://www.worldcubeassociation.org/persons/2019NGUY14) | 1 639 km |
+| 125 | [Nguyễn Viết Duy](https://www.worldcubeassociation.org/persons/2018DUYN02) | 1 613 km |
+| 126 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | 1 530 km |
+| 127 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 1 511 km |
+| 128 | [Ngô Minh Khang](https://www.worldcubeassociation.org/persons/2022KHAN72) | 1 481 km |
+| 129 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | 1 322 km |
+| 130 | [Đinh Hữu Phúc](https://www.worldcubeassociation.org/persons/2022PHUC01) | 1 259 km |
+| 131 | [Phạm Chiêu Minh](https://www.worldcubeassociation.org/persons/2016MINH12) | 1 237 km |
+| 132 | [Trần Duy Lợi](https://www.worldcubeassociation.org/persons/2017LOIT01) | 1 190 km |
+| 133 | [Trương Quí Bảo](https://www.worldcubeassociation.org/persons/2019BAOT01) | 1 185 km |
+| 134 | [Huỳnh Tấn Đức](https://www.worldcubeassociation.org/persons/2022DUCH01) | 1 185 km |
+| 135 | [Thái Bảo Long](https://www.worldcubeassociation.org/persons/2022LONG10) | 1 185 km |
+| 136 | [Bùi Trương Nhật Huy](https://www.worldcubeassociation.org/persons/2022HUYB02) | 1 178 km |
+| 137 | [Phạm Trương Phát](https://www.worldcubeassociation.org/persons/2022PHAT01) | 1 175 km |
+| 138 | [Nguyễn Đức Thịnh](https://www.worldcubeassociation.org/persons/2024THIN02) | 1 169 km |
+| 139 | [Vũ Phúc Bảo Long](https://www.worldcubeassociation.org/persons/2024LONG11) | 1 162 km |
+| 140 | [Vũ Phúc Hưng](https://www.worldcubeassociation.org/persons/2024HUNG08) | 1 162 km |
+| 141 | [Tạ Quang Dũng](https://www.worldcubeassociation.org/persons/2022DUNG05) | 1 160 km |
+| 142 | [Lưu Hoàng Bảo](https://www.worldcubeassociation.org/persons/2019BAOL02) | 1 159 km |
+| 143 | [Nguyễn Phước Bảo Châu](https://www.worldcubeassociation.org/persons/2024CHAU05) | 1 158 km |
+| 144 | [Đỗ Vũ Minh](https://www.worldcubeassociation.org/persons/2018MINH01) | 1 157 km |
+| 145 | [Trần Lệnh Thiếu Long](https://www.worldcubeassociation.org/persons/2019LONG13) | 1 156 km |
+| 146 | [Vũ Minh Hiển](https://www.worldcubeassociation.org/persons/2017HIEN03) | 1 154 km |
+| 147 | [Nguyễn Phong](https://www.worldcubeassociation.org/persons/2022PHON10) | 1 149 km |
+| 148 | [Nguyễn Khánh Toàn](https://www.worldcubeassociation.org/persons/2025TOAN01) | 1 149 km |
+| 149 | [Nguyễn Hoàng Khôi Nguyên](https://www.worldcubeassociation.org/persons/2022NGUY25) | 1 148 km |
+| 150 | [Trần Minh Quân](https://www.worldcubeassociation.org/persons/2010TRAN11) | 1 147 km |
+| 151 | [Nguyễn Ngọc Hải](https://www.worldcubeassociation.org/persons/2014HING01) | 1 147 km |
+| 152 | [Nguyễn Minh Nhật](https://www.worldcubeassociation.org/persons/2022NHAT03) | 1 146 km |
+| 153 | [Nguyễn Echemendia Tuấn Anh](https://www.worldcubeassociation.org/persons/2019ANHN05) | 1 144 km |
+| 154 | [Võ Tín Nghĩa](https://www.worldcubeassociation.org/persons/2012NGHA01) | 1 143 km |
+| 155 | [Ngô Quang Hải](https://www.worldcubeassociation.org/persons/2022HAIN02) | 1 142 km |
+| 156 | [Nguyễn Nhật Minh](https://www.worldcubeassociation.org/persons/2022MINH09) | 1 142 km |
+| 157 | [Đặng Hoàng Kiên](https://www.worldcubeassociation.org/persons/2024KIEN01) | 1 142 km |
+| 158 | [Hoàng Hiển Long](https://www.worldcubeassociation.org/persons/2023LONG18) | 1 139 km |
+| 159 | [Trần Thiệu Phong](https://www.worldcubeassociation.org/persons/2025PHON05) | 1 138 km |
+| 160 | [Nguyễn Bá Thành](https://www.worldcubeassociation.org/persons/2026THAN02) | 1 138 km |
+| 161 | [Nguyễn Nguyên Hoàng](https://www.worldcubeassociation.org/persons/2024HOAN06) | 1 136 km |
+| 162 | [Đỗ Quang Minh](https://www.worldcubeassociation.org/persons/2020MINH12) | 973 km |
+| 163 | [Phong Hoang](https://www.worldcubeassociation.org/persons/2023HOAN07) | 894 km |
+| 164 | [Khanh Do](https://www.worldcubeassociation.org/persons/2022DOKH01) | 767 km |
+| 165 | [Nguyễn Hùng Khánh](https://www.worldcubeassociation.org/persons/2018KHAN34) | 747 km |
+| 166 | [Đỗ Phương Thảo](https://www.worldcubeassociation.org/persons/2023THAO01) | 746 km |
+| 167 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) | 744 km |
+| 168 | [Shin Nguyen](https://www.worldcubeassociation.org/persons/2024NGUY44) | 645 km |
+| 169 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) | 635 km |
+| 170 | [Phạm Thuý Huyền](https://www.worldcubeassociation.org/persons/2018HUYE01) | 624 km |
+| 171 | [Kiều Gia Thịnh](https://www.worldcubeassociation.org/persons/2018THIN02) | 620 km |
+| 172 | [Lưu Vũ Thái Linh](https://www.worldcubeassociation.org/persons/2018LINH11) | 614 km |
+| 173 | [Phan Lê Thanh Hùng](https://www.worldcubeassociation.org/persons/2019HUNG11) | 614 km |
+| 174 | [Trần Ngọc Sang](https://www.worldcubeassociation.org/persons/2022SANG07) | 614 km |
+| 175 | [Nguyễn Quốc Khánh](https://www.worldcubeassociation.org/persons/2022KHAN38) | 611 km |
+| 176 | [Đoàn Khánh Lâm](https://www.worldcubeassociation.org/persons/2022LAMD01) | 608 km |
+| 177 | [Trương Hoàng Chí Anh](https://www.worldcubeassociation.org/persons/2022ANHT01) | 608 km |
+| 178 | [Đỗ Thành Nhật Luân](https://www.worldcubeassociation.org/persons/2022LUAN01) | 607 km |
+| 179 | [Nguyễn Khoa Điền](https://www.worldcubeassociation.org/persons/2022DIEN01) | 606 km |
+| 180 | [Nguyễn Văn Nghĩa](https://www.worldcubeassociation.org/persons/2018NGHI02) | 603 km |
+| 181 | [Nguyễn Tăng Phát](https://www.worldcubeassociation.org/persons/2018PHAT01) | 540 km |
+| 182 | [Nguyen Quang Huy](https://www.worldcubeassociation.org/persons/2017HUYN10) | 535 km |
+| 183 | [Vo Nhu Vinh Khang](https://www.worldcubeassociation.org/persons/2022KHAN03) | 516 km |
+| 184 | [Hung Lam Tran](https://www.worldcubeassociation.org/persons/2026TRAN07) | 452 km |
+| 185 | [Quan Tran](https://www.worldcubeassociation.org/persons/2025TRAN02) | 393 km |
+| 186 | [Minh Phuc Anh Martin Tran](https://www.worldcubeassociation.org/persons/2023TRAN32) | 358 km |
+| 187 | [Vu Nguyen](https://www.worldcubeassociation.org/persons/2024NGUY45) | 357 km |
+| 188 | [Lê Văn Tuấn](https://www.worldcubeassociation.org/persons/2018TUAN01) | 314 km |
+| 189 | [Minh Huynh](https://www.worldcubeassociation.org/persons/2023HUYN06) | 299 km |
+| 190 | [Nguyễn Chánh Bá](https://www.worldcubeassociation.org/persons/2013BANG01) | 266 km |
+| 191 | [Lê Gia Bảo](https://www.worldcubeassociation.org/persons/2017BAOL02) | 266 km |
+| 192 | [Dư Tiến Công](https://www.worldcubeassociation.org/persons/2018CONG02) | 266 km |
+| 193 | [Nguyễn Phúc Sơn](https://www.worldcubeassociation.org/persons/2018SONN04) | 266 km |
+| 194 | [Trần Minh Quân](https://www.worldcubeassociation.org/persons/2018QUAN18) | 266 km |
+| 195 | [Trần Tuấn Kiệt](https://www.worldcubeassociation.org/persons/2017KIET03) | 261 km |
+| 196 | [Duc Do](https://www.worldcubeassociation.org/persons/2025DODU01) | 231 km |
+| 197 | [Si Huy Tran](https://www.worldcubeassociation.org/persons/2026TRAN17) | 222 km |
+| 198 | [Khuong Vu](https://www.worldcubeassociation.org/persons/2024VUKH01) | 206 km |
+| 199 | [Thanh Trinh](https://www.worldcubeassociation.org/persons/2026TRIN01) | 198 km |
+| 200 | [Tưởng Phi Anh](https://www.worldcubeassociation.org/persons/2018ANHT03) | 175 km |
 
 
 <a href="https://github.com/noeruchangd/wca_statistics_vn" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

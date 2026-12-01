@@ -1,14 +1,14 @@
 ## Number of people to reach milestone in competitions count
 
 *Note: Only Vietnamese competitors are taken into account.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 | # | Competitions | Persons |
 | ---: | :--- | ---: |
-| 1 | >= 1 | 3113 |
-| 2 | >= 5 | 355 |
-| 3 | >= 10 | 106 |
-| 4 | >= 15 | 46 |
+| 1 | >= 1 | 3136 |
+| 2 | >= 5 | 360 |
+| 3 | >= 10 | 107 |
+| 4 | >= 15 | 47 |
 | 5 | >= 20 | 22 |
 | 6 | >= 50 | 0 |
 | 7 | >= 100 | 0 |

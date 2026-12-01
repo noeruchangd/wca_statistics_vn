@@ -1,7 +1,7 @@
 ## Most competitions before winning
 
 *Note: Only those competitions count, which held the given event.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### 3x3x3 Cube
@@ -12,12 +12,12 @@
 | 2 | 13 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | [Rowland Heights Fall B 2026](https://www.worldcubeassociation.org/competitions/RowlandHeightsFallB2026) |
 | 3 | 12 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | [HCMC Cubing Autumn 2024](https://www.worldcubeassociation.org/competitions/HCMCCubingAutumn2024) |
 | 4 | 10 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | [SA State Championship 2021](https://www.worldcubeassociation.org/competitions/SAStateChampionship2021) |
-| 5 | 9 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) | [A Sunday in Ashfield 2024](https://www.worldcubeassociation.org/competitions/ASundayinAshfield2024) |
-| 6 | 7 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | [NxN in Hanoi 2024](https://www.worldcubeassociation.org/competitions/NxNinHanoi2024) |
-| 7 | 5 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |
-| 8 | 4 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | [Da Nang Open 2022](https://www.worldcubeassociation.org/competitions/DaNangOpen2022) |
-| 9 | 3 | [Nguyễn Quang Trung](https://www.worldcubeassociation.org/persons/2011NGUY10) | [Ha Noi Open 2014](https://www.worldcubeassociation.org/competitions/HaNoiOpen2014) |
-| 10 | 3 | [Nguyễn Tấn Hưng](https://www.worldcubeassociation.org/persons/2011HANG01) | [Ho Chi Minh Cubic 2014](https://www.worldcubeassociation.org/competitions/HoChiMinhCubic2014) |
+| 5 | 10 | [Đàm Cao Thanh Tùng](https://www.worldcubeassociation.org/persons/2022TUNG03) | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) |
+| 6 | 9 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) | [A Sunday in Ashfield 2024](https://www.worldcubeassociation.org/competitions/ASundayinAshfield2024) |
+| 7 | 7 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | [NxN in Hanoi 2024](https://www.worldcubeassociation.org/competitions/NxNinHanoi2024) |
+| 8 | 5 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |
+| 9 | 4 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | [Da Nang Open 2022](https://www.worldcubeassociation.org/competitions/DaNangOpen2022) |
+| 10 | 3 | [Nguyễn Quang Trung](https://www.worldcubeassociation.org/persons/2011NGUY10) | [Ha Noi Open 2014](https://www.worldcubeassociation.org/competitions/HaNoiOpen2014) |
 
 ### 2x2x2 Cube
 
@@ -126,9 +126,9 @@
 | 5 | 4 | [Nguyễn Trần Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2024HIEU04) | [Only Cubes in Scarborough 2026](https://www.worldcubeassociation.org/competitions/OnlyCubesinScarborough2026) |
 | 6 | 3 | [Nguyễn Huy Hoàng](https://www.worldcubeassociation.org/persons/2016HOAN12) | [Ho Chi Minh Spring Open 2018](https://www.worldcubeassociation.org/competitions/HoChiMinhSpringOpen2018) |
 | 7 | 3 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | [Simi Mini A 2026](https://www.worldcubeassociation.org/competitions/SimiMiniA2026) |
-| 8 | 2 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | [Ha Noi Open 2012](https://www.worldcubeassociation.org/competitions/HaNoi2012) |
-| 9 | 2 | [Nguyễn Hùng Long](https://www.worldcubeassociation.org/persons/2015LONG02) | [Ha Noi Open 2018](https://www.worldcubeassociation.org/competitions/HaNoiOpen2018) |
-| 10 | 2 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) |
+| 8 | 3 | [Trần Nhật Minh](https://www.worldcubeassociation.org/persons/2025MINH06) | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) |
+| 9 | 2 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | [Ha Noi Open 2012](https://www.worldcubeassociation.org/competitions/HaNoi2012) |
+| 10 | 2 | [Nguyễn Hùng Long](https://www.worldcubeassociation.org/persons/2015LONG02) | [Ha Noi Open 2018](https://www.worldcubeassociation.org/competitions/HaNoiOpen2018) |
 
 ### Megaminx
 

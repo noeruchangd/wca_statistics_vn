@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -44,10 +44,10 @@
 | 4 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1.11** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 2.01, 4.66, 1.11, 1.41, 1.32 |
 | 5 | [Huỳnh Hữu Anh Khoa](https://www.worldcubeassociation.org/persons/2023KHOA03) | **1.25** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) | 2.92, 2.17, 3.01, 1.25, 1.78 |
 | 6 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) | **1.27** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 1.27, 1.53, 2.23, 1.82, 1.84 |
-| 7 | [Hồ Đức Minh](https://www.worldcubeassociation.org/persons/2022MINH04) | **1.44** | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026) | 2.59, 1.96, 8.87, 1.44, 3.95 |
+| 7 | [Hồ Đức Minh](https://www.worldcubeassociation.org/persons/2022MINH04) | **1.40** | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) | 2.11, 1.40, 3.93, 4.42, 1.92 |
 | 8 | [Nguyễn Hoàng Hải](https://www.worldcubeassociation.org/persons/2022HAIN03) | **1.46** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 2.72, 4.71, 2.66, 1.46, 2.57 |
 | 9 | [Trịnh Quang Dũng](https://www.worldcubeassociation.org/persons/2019DUNG01) | **1.56** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 1.62, 3.99, 1.96, 2.76, 1.56 |
-| 10 | [Hoàng Quang Khải](https://www.worldcubeassociation.org/persons/2022KHAI01) | **1.63** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 2.26, 2.92, 1.63, 2.07, DNF |
+| 10 | [Đàm Cao Thanh Tùng](https://www.worldcubeassociation.org/persons/2022TUNG03) | **1.56** | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) | 4.18, 1.56, 3.97, 5.21, 4.02 |
 
 ### 2x2x2 Cube - Average
 
@@ -60,9 +60,9 @@
 | 5 | [Huỳnh Hữu Anh Khoa](https://www.worldcubeassociation.org/persons/2023KHOA03) | **1.78** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) | 1.55, 1.47, 3.79, 1.63, 2.16 |
 | 6 | [Trịnh Quang Dũng](https://www.worldcubeassociation.org/persons/2019DUNG01) | **2.11** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 1.62, 3.99, 1.96, 2.76, 1.56 |
 | 7 | [Nguyễn Anh Khôi](https://www.worldcubeassociation.org/persons/2020KHOI01) | **2.23** | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026) | 2.37, 1.85, 4.22, 1.93, 2.38 |
-| 8 | [Hoàng Quang Khải](https://www.worldcubeassociation.org/persons/2022KHAI01) | **2.26** | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) | 2.41, 2.40, 1.92, 2.66, 1.97 |
-| 9 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | **2.30** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) | 1.91, 2.42, 6.22, 2.31, 2.18 |
-| 10 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | **2.39** | [Belgrave Open 2026](https://www.worldcubeassociation.org/competitions/BelgraveOpen2026) | 4.13, 4.74, 0.83, 1.82, 1.22 |
+| 8 | [Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2019DANG13) | **2.23** | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) | 2.16, 2.07, 2.77, 2.46, 2.03 |
+| 9 | [Hoàng Quang Khải](https://www.worldcubeassociation.org/persons/2022KHAI01) | **2.26** | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) | 2.41, 2.40, 1.92, 2.66, 1.97 |
+| 10 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | **2.30** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) | 1.91, 2.42, 6.22, 2.31, 2.18 |
 
 ### 4x4x4 Cube - Single
 
@@ -320,8 +320,8 @@
 
 | # | Person | Result | Competition | Details |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **2.56** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 3.32, 3.44, 2.22, 2.15, 1.34 |
-| 2 | [Đàm Cao Thanh Tùng](https://www.worldcubeassociation.org/persons/2022TUNG03) | **2.60** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 2.19, 2.50, 3.12, 0.98, 5.27 |
+| 1 | [Đàm Cao Thanh Tùng](https://www.worldcubeassociation.org/persons/2022TUNG03) | **2.28** | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) | 1.86, 1.86, 2.90, 4.78, 2.07 |
+| 2 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **2.56** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 3.32, 3.44, 2.22, 2.15, 1.34 |
 | 3 | [Đàm Triệu Hồng Phúc](https://www.worldcubeassociation.org/persons/2026PHUC03) | **2.87** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 2.72, 2.93, 2.97, 3.87, 2.31 |
 | 4 | [Tạ Quang Dũng](https://www.worldcubeassociation.org/persons/2022DUNG05) | **2.92** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 5.02, 3.30, 2.80, 2.66, 1.10 |
 | 5 | [Bùi Gia Huy](https://www.worldcubeassociation.org/persons/2022HUYB01) | **3.07** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) | 3.23, 4.33, 1.55, 3.69, 2.30 |
@@ -386,7 +386,7 @@
 | 4 | [Nguyễn Ngọc Đức](https://www.worldcubeassociation.org/persons/2024DUCN03) | **3.30** | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) | 2.89, 3.36, 2.95, 3.60, 4.04 |
 | 5 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **4.27** | [Temecula Valley BTS 2026](https://www.worldcubeassociation.org/competitions/TemeculaValleyBackToSchool2026) | 3.83, 4.23, 4.69, 5.43, 3.88 |
 | 6 | [Anh Nguyen Tien Duy](https://www.worldcubeassociation.org/persons/2024DUYA01) | **4.27** | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) | 3.74, 5.81, 3.26, DNF, 3.24 |
-| 7 | [Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2019DANG13) | **4.47** | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) | 3.90, 5.43, 5.64, 3.54, 4.08 |
+| 7 | [Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2019DANG13) | **4.36** | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) | 3.67, 5.00, 3.99, 4.09, 9.52 |
 | 8 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | **4.50** | [Puzzling Parramatta 2026](https://www.worldcubeassociation.org/competitions/PuzzlingParramatta2026) | 4.94, 3.97, 6.50, 4.24, 4.33 |
 | 9 | [Hồ Đức Minh](https://www.worldcubeassociation.org/persons/2022MINH04) | **4.57** | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) | 6.81, 5.02, 4.70, 3.99, 3.74 |
 | 10 | [Ngô Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2020HIEU01) | **4.64** | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) | 5.43, 5.31, 5.10, 3.50, 3.49 |

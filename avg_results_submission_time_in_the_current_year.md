@@ -1,11 +1,11 @@
 ## Average results submission time in the current year by Vietnamese delegates
 
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 | # | Delegate | Average time | Total delegated |
 | ---: | ---: | :--- | ---: |
 | 1 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | 1d 7.26h | 5 |
-| 2 | [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 1d 16.91h | 7 |
+| 2 | [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 1d 12.20h | 8 |
 | 3 | [Lê Trần Đăng Quỳnh](https://www.worldcubeassociation.org/persons/2017QUYN03) | 2d 22.95h | 2 |
 | 4 | [Toan Do Cong](https://www.worldcubeassociation.org/persons/2010CONG02) | 5d 4.07h | 1 |
 

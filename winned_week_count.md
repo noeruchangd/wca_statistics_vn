@@ -1,7 +1,7 @@
 ## Winned week count
 
 *Note: In other words it's the number of weeks when the given person got the fastest single in the given event.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### 3x3x3 Cube
@@ -37,7 +37,7 @@
 | 2 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) | 14 |
 | 3 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 13 |
 | 4 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | 12 |
-| 5 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 10 |
+| 5 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 11 |
 | 6 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 9 |
 | 7 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 7 |
 | 8 | [Viet Hoang Nguyen](https://www.worldcubeassociation.org/persons/2019NGUY14) | 7 |
@@ -192,6 +192,7 @@
 | 7 | [Nguyễn Minh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG03) | 1 |
 | 8 | [Nguyễn Duy Sơn](https://www.worldcubeassociation.org/persons/2020SONN01) | 1 |
 | 9 | [Lê Thủy Triều](https://www.worldcubeassociation.org/persons/2018TRIE03) | 1 |
+| 10 | [Si Huy Tran](https://www.worldcubeassociation.org/persons/2026TRAN17) | 1 |
 
 ### 3x3x3 One-Handed
 

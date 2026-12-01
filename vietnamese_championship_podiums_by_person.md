@@ -1,6 +1,6 @@
 ## Vietnamese Championship podiums by person
 
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 | # | Person | Gold | Silver | Bronze | Total |
 | ---: | :--- | :--: | :--: | :--: | :--: |
