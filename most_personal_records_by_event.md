@@ -1,7 +1,7 @@
 ## Most personal records by event
 
 *Note: Counts how many personal records (single or average) a competitor achieved in each event.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube
@@ -113,7 +113,7 @@
 
 | # | PRs | Person |
 | ---: | ---: | :--- |
-| 1 | 10 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
+| 1 | 11 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
 | 2 | 7 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) |
 | 3 | 7 | [Nhâm Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2023DANG01) |
 | 4 | 4 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |

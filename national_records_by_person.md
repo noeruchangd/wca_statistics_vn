@@ -1,6 +1,6 @@
 ## National records count by person
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | # | NRs | Person |
 | ---: | ---: | :--- |
@@ -26,19 +26,19 @@
 | 20 | 5 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) |
 | 21 | 5 | [Nông Quốc Khánh](https://www.worldcubeassociation.org/persons/2022KHAN31) |
 | 22 | 5 | [Phạm Thế Quyền](https://www.worldcubeassociation.org/persons/2010PHAM08) |
-| 23 | 4 | [Đỗ Anh Tuấn](https://www.worldcubeassociation.org/persons/2016TUAN07) |
-| 24 | 4 | [Nguyễn Huy Hoàng](https://www.worldcubeassociation.org/persons/2016HOAN12) |
-| 25 | 4 | [Trịnh Quốc Anh](https://www.worldcubeassociation.org/persons/2010TRIN03) |
-| 26 | 4 | [Van Tien Trung Vu](https://www.worldcubeassociation.org/persons/2010VUVA01) |
-| 27 | 3 | [Lê Quốc Khánh](https://www.worldcubeassociation.org/persons/2016KHAN14) |
-| 28 | 3 | [Nguyễn An Phong](https://www.worldcubeassociation.org/persons/2018PHON02) |
-| 29 | 3 | [Nguyễn Đức Anh](https://www.worldcubeassociation.org/persons/2013ANHN01) |
-| 30 | 3 | [Nguyễn Hoàng Thiên Vũ](https://www.worldcubeassociation.org/persons/2019VUNG02) |
-| 31 | 3 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) |
-| 32 | 3 | [Pham Thien Chinh Le](https://www.worldcubeassociation.org/persons/2010LEPH01) |
-| 33 | 3 | [Phạm Việt Dũng](https://www.worldcubeassociation.org/persons/2010PHAM09) |
-| 34 | 3 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) |
-| 35 | 3 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
+| 23 | 5 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
+| 24 | 4 | [Đỗ Anh Tuấn](https://www.worldcubeassociation.org/persons/2016TUAN07) |
+| 25 | 4 | [Nguyễn Huy Hoàng](https://www.worldcubeassociation.org/persons/2016HOAN12) |
+| 26 | 4 | [Trịnh Quốc Anh](https://www.worldcubeassociation.org/persons/2010TRIN03) |
+| 27 | 4 | [Van Tien Trung Vu](https://www.worldcubeassociation.org/persons/2010VUVA01) |
+| 28 | 3 | [Lê Quốc Khánh](https://www.worldcubeassociation.org/persons/2016KHAN14) |
+| 29 | 3 | [Nguyễn An Phong](https://www.worldcubeassociation.org/persons/2018PHON02) |
+| 30 | 3 | [Nguyễn Đức Anh](https://www.worldcubeassociation.org/persons/2013ANHN01) |
+| 31 | 3 | [Nguyễn Hoàng Thiên Vũ](https://www.worldcubeassociation.org/persons/2019VUNG02) |
+| 32 | 3 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) |
+| 33 | 3 | [Pham Thien Chinh Le](https://www.worldcubeassociation.org/persons/2010LEPH01) |
+| 34 | 3 | [Phạm Việt Dũng](https://www.worldcubeassociation.org/persons/2010PHAM09) |
+| 35 | 3 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) |
 | 36 | 2 | [Dương Công Tuyền](https://www.worldcubeassociation.org/persons/2022TUYE01) |
 | 37 | 2 | [Đàm Cao Thanh Tùng](https://www.worldcubeassociation.org/persons/2022TUNG03) |
 | 38 | 2 | [Hồ Phú Nhật](https://www.worldcubeassociation.org/persons/2023NHAT01) |

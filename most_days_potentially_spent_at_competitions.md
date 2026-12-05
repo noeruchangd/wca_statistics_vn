@@ -1,6 +1,6 @@
 ## Most days potentially spent at competitions
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | # | Days | Person | Competitions |
 | ---: | ---: | :--- | ---: |
@@ -14,7 +14,7 @@
 | 8 | 48 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | 23 |
 | 9 | 47 | [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 27 |
 | 10 | 44 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) | 24 |
-| 11 | 41 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 28 |
+| 11 | 42 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 29 |
 | 12 | 40 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | 23 |
 | 13 | 39 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 23 |
 | 14 | 38 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | 24 |

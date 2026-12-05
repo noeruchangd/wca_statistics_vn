@@ -1,7 +1,7 @@
 ## Fewest competitors contest
 
 *Note: Competitions with the least number of competitors participated.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | # | Competitors | Competition |
 | ---: | ---: | :--- |

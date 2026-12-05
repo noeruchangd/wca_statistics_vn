@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube
@@ -113,7 +113,7 @@
 
 | # | Ao5 | Person | Times |
 | ---: | ---: | :--- | :--- |
-| 1 | 24.00 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 25, 24, 25, 22, 23 |
+| 1 | 23.00 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 22, 23, 26, 24, 22 |
 | 2 | 24.00 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 23, 23, 24, 27, 25 |
 | 3 | 28.00 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) | 32, 30, 24, 30, 24 |
 | 4 | 29.33 | [Tomáš Nguyen](https://www.worldcubeassociation.org/persons/2014QUYN02) | 27, 31, 33, 29, 28 |

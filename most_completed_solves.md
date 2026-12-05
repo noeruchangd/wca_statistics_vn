@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### Competition
@@ -43,7 +43,7 @@
 | 9 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | **1215** | 1251 |
 | 10 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) | **1085** | 1097 |
 | 11 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | **1077** | 1108 |
-| 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **930** | 938 |
+| 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **933** | 941 |
 | 13 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **919** | 961 |
 | 14 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | **844** | 860 |
 | 15 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **835** | 843 |
@@ -58,7 +58,7 @@
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
 | 1 | 2024 | **27794** | 28805 |
-| 2 | 2026 | **23841** | 24888 |
+| 2 | 2026 | **23844** | 24891 |
 | 3 | 2025 | **17349** | 18066 |
 | 4 | 2023 | **15710** | 16203 |
 | 5 | 2022 | **14897** | 15268 |
@@ -94,7 +94,7 @@
 | 12 | 7x7x7 Cube | **1362** | 1409 |
 | 13 | 3x3x3 Blindfolded | **561** | 1628 |
 | 14 | Magic | **544** | 618 |
-| 15 | 3x3x3 Fewest Moves | **270** | 383 |
+| 15 | 3x3x3 Fewest Moves | **273** | 386 |
 | 16 | Master Magic | **143** | 150 |
 | 17 | 3x3x3 Multi-Blind | **40** | 65 |
 | 18 | 3x3x3 With Feet | **35** | 47 |

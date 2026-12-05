@@ -1,6 +1,6 @@
 ## Sum of national rankings (single)
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | # | Person | SoR | 333 | 222 | 444 | 555 | 666 | 777 | 333oh | sq1 | minx | pyram | skewb | clock | 444bf | 555bf | 333bf | 333fm | 333mbf |
 | ---: | :--- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
@@ -123,8 +123,8 @@
 | 117 | [Bach Nguyen](https://www.worldcubeassociation.org/persons/2025NGUY39) | 2681 | 63 | 390 | 80 | 47 | 49 | 60 | 56 | 166 | 69 | 723 | 552 | 206 | 11 | 4 | 108 | 76 | 21 |
 | 118 | [Lê Phùng Nguyên Khang](https://www.worldcubeassociation.org/persons/2023KHAN41) | 2689 | 105 | 148 | 111 | 80 | 185 | 143 | 85 | 65 | 8 | 781 | 552 | 206 | 11 | 4 | 108 | 76 | 21 |
 | 119 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 2699 | 653 | 349 | 205 | 187 | 104 | 103 | 503 | 101 | 58 | 132 | 94 | 54 | 11 | 4 | 63 | 57 | 21 |
-| 120 | [Phan Trần Phương Thiên](https://www.worldcubeassociation.org/persons/2024THIE04) | 2702 | 65 | 45 | 464 | 557 | 185 | 143 | 76 | 166 | 255 | 183 | 137 | 206 | 11 | 4 | 108 | 76 | 21 |
-| 121 | [Ninh Nguyễn Phạm Tuân](https://www.worldcubeassociation.org/persons/2018TUAN03) | 2702 | 416 | 115 | 419 | 557 | 185 | 143 | 115 | 166 | 50 | 83 | 169 | 64 | 11 | 4 | 108 | 76 | 21 |
+| 120 | [Ninh Nguyễn Phạm Tuân](https://www.worldcubeassociation.org/persons/2018TUAN03) | 2702 | 416 | 115 | 419 | 557 | 185 | 143 | 115 | 166 | 50 | 83 | 169 | 64 | 11 | 4 | 108 | 76 | 21 |
+| 121 | [Phan Trần Phương Thiên](https://www.worldcubeassociation.org/persons/2024THIE04) | 2702 | 65 | 45 | 464 | 557 | 185 | 143 | 76 | 166 | 255 | 183 | 137 | 206 | 11 | 4 | 108 | 76 | 21 |
 | 122 | [Nguyễn Tài Đức](https://www.worldcubeassociation.org/persons/2010NGUY38) | 2705 | 370 | 172 | 289 | 220 | 185 | 143 | 128 | 166 | 228 | 257 | 190 | 206 | 11 | 4 | 39 | 76 | 21 |
 | 123 | [Bùi Gia Nguyễn](https://www.worldcubeassociation.org/persons/2024NGUY28) | 2705 | 494 | 262 | 420 | 148 | 138 | 143 | 310 | 89 | 86 | 245 | 169 | 21 | 11 | 4 | 108 | 36 | 21 |
 | 124 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) | 2744 | 155 | 158 | 161 | 75 | 185 | 143 | 579 | 50 | 3 | 257 | 552 | 206 | 11 | 4 | 108 | 76 | 21 |
@@ -148,8 +148,8 @@
 | 142 | [Nguyễn Mạnh Hưng](https://www.worldcubeassociation.org/persons/2018HUNG11) | 2950 | 139 | 240 | 333 | 234 | 185 | 143 | 457 | 166 | 255 | 190 | 192 | 196 | 11 | 4 | 108 | 76 | 21 |
 | 143 | [Trần Thanh Phong](https://www.worldcubeassociation.org/persons/2016PHON03) | 2957 | 143 | 199 | 107 | 54 | 62 | 59 | 153 | 166 | 255 | 781 | 552 | 206 | 11 | 4 | 108 | 76 | 21 |
 | 144 | [Bùi Vĩnh An Tường](https://www.worldcubeassociation.org/persons/2023TUON02) | 2963 | 93 | 125 | 70 | 127 | 185 | 143 | 40 | 166 | 255 | 781 | 552 | 206 | 11 | 4 | 108 | 76 | 21 |
-| 145 | [Lê Mạnh Hải](https://www.worldcubeassociation.org/persons/2025HAIL01) | 2965 | 789 | 188 | 305 | 133 | 120 | 100 | 209 | 83 | 107 | 290 | 319 | 102 | 11 | 4 | 108 | 76 | 21 |
-| 146 | [Nguyễn Ngọc Phương](https://www.worldcubeassociation.org/persons/2016PHUO01) | 2965 | 547 | 355 | 133 | 84 | 53 | 143 | 242 | 42 | 96 | 292 | 552 | 206 | 11 | 4 | 108 | 76 | 21 |
+| 145 | [Nguyễn Ngọc Phương](https://www.worldcubeassociation.org/persons/2016PHUO01) | 2965 | 547 | 355 | 133 | 84 | 53 | 143 | 242 | 42 | 96 | 292 | 552 | 206 | 11 | 4 | 108 | 76 | 21 |
+| 146 | [Lê Mạnh Hải](https://www.worldcubeassociation.org/persons/2025HAIL01) | 2965 | 789 | 188 | 305 | 133 | 120 | 100 | 209 | 83 | 107 | 290 | 319 | 102 | 11 | 4 | 108 | 76 | 21 |
 | 147 | [Nguyễn Bảo Ngân](https://www.worldcubeassociation.org/persons/2014NGAN01) | 2967 | 228 | 473 | 83 | 60 | 185 | 143 | 981 | 166 | 31 | 30 | 161 | 206 | 11 | 4 | 108 | 76 | 21 |
 | 148 | [Nguyễn Ngọc Lê Hoàng](https://www.worldcubeassociation.org/persons/2018HOAN10) | 2998 | 238 | 322 | 140 | 102 | 185 | 143 | 187 | 166 | 255 | 781 | 53 | 206 | 11 | 4 | 108 | 76 | 21 |
 | 149 | [Lê Hoàng Duy](https://www.worldcubeassociation.org/persons/2024DUYL01) | 3005 | 541 | 163 | 180 | 117 | 112 | 91 | 118 | 166 | 126 | 533 | 461 | 206 | 11 | 4 | 108 | 47 | 21 |

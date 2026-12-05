@@ -1,7 +1,7 @@
 ## Best medal collection from abroad by person
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | # | Person | Gold | Silver | Bronze | Total |
 | ---: | :--- | :--: | :--: | :--: | :--: |
@@ -11,16 +11,16 @@
 | 4 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **6** | 10 | 5 | 21 |
 | 5 | [Phạm Anh Khoa](https://www.worldcubeassociation.org/persons/2014KHOA01) | **4** | 0 | 4 | 8 |
 | 6 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **3** | 10 | 13 | 26 |
-| 7 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | **1** | 6 | 4 | 11 |
-| 8 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | **1** | 2 | 4 | 7 |
-| 9 | [Nông Quốc Khánh](https://www.worldcubeassociation.org/persons/2022KHAN31) | **1** | 2 | 0 | 3 |
-| 10 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) | **1** | 1 | 3 | 5 |
-| 11 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | **1** | 1 | 3 | 5 |
-| 12 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | **1** | 1 | 1 | 3 |
-| 13 | [Nguyễn Trần Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2024HIEU04) | **1** | 0 | 0 | 1 |
-| 14 | [Quan Lập Văn](https://www.worldcubeassociation.org/persons/2026VANQ01) | **1** | 0 | 0 | 1 |
-| 15 | [Trần Mạnh Quân](https://www.worldcubeassociation.org/persons/2014QUAN02) | **1** | 0 | 0 | 1 |
-| 16 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **0** | 7 | 6 | 13 |
+| 7 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **1** | 7 | 6 | 14 |
+| 8 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | **1** | 6 | 4 | 11 |
+| 9 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | **1** | 2 | 4 | 7 |
+| 10 | [Nông Quốc Khánh](https://www.worldcubeassociation.org/persons/2022KHAN31) | **1** | 2 | 0 | 3 |
+| 11 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) | **1** | 1 | 3 | 5 |
+| 12 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | **1** | 1 | 3 | 5 |
+| 13 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | **1** | 1 | 1 | 3 |
+| 14 | [Nguyễn Trần Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2024HIEU04) | **1** | 0 | 0 | 1 |
+| 15 | [Quan Lập Văn](https://www.worldcubeassociation.org/persons/2026VANQ01) | **1** | 0 | 0 | 1 |
+| 16 | [Trần Mạnh Quân](https://www.worldcubeassociation.org/persons/2014QUAN02) | **1** | 0 | 0 | 1 |
 | 17 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | **0** | 4 | 5 | 9 |
 | 18 | [Tuan Nghia Duong](https://www.worldcubeassociation.org/persons/2010DUON01) | **0** | 2 | 2 | 4 |
 | 19 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | **0** | 2 | 1 | 3 |

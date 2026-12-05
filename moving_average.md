@@ -7,7 +7,7 @@
       Here we use α = 0.8, meaning that the average emphasizes last ~5 results
       (weight of results older than 5 is around 1/3 in total and decreases quickly for particular results).
       People with less than 5 averages are ignored (as there's not much data to base on).*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube
@@ -297,8 +297,8 @@
 
 | # | Moving average | Person |
 | ---: | ---: | :--- |
-| 1 | 25.45 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |
-| 2 | 25.56 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
+| 1 | 24.99 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
+| 2 | 25.45 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |
 
 ### 3x3x3 One-Handed
 

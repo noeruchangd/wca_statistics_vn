@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -230,7 +230,7 @@
 
 | # | Person | Result | Competition | Details |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **23.67** | [FMC World 2026](https://www.worldcubeassociation.org/competitions/FMCWorld2026) | 22, 23, 26 |
+| 1 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **23.33** | [GAN WCA Oceanic FMC 2026](https://www.worldcubeassociation.org/competitions/GANWCAOceanicFMC2026) | 24, 22, 24 |
 | 2 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **24.33** | [Vietnam FMC Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamFMCChampionship2026) | 23, 23, 27 |
 | 3 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) | **26.00** | [Vietnam FMC Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamFMCChampionship2026) | 24, 30, 24 |
 | 4 | [Trần Hoàng Việt](https://www.worldcubeassociation.org/persons/2026VIET01) | **32.00** | [Vietnam FMC Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamFMCChampionship2026) | 27, 36, 33 |

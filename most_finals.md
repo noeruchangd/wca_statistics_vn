@@ -1,6 +1,6 @@
 ## Most finals
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | # | Finals | Person |
 | ---: | ---: | :--- |
@@ -12,7 +12,7 @@
 | 6 | 122 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |
 | 7 | 122 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) |
 | 8 | 118 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) |
-| 9 | 115 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
+| 9 | 116 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
 | 10 | 115 | [Nguyễn Việt Hoàng](https://www.worldcubeassociation.org/persons/2010NGUY44) |
 | 11 | 109 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) |
 | 12 | 104 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) |
