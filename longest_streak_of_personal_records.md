@@ -1,6 +1,6 @@
 ## Longest streak of competitions with a personal record done
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | # | Competitions | Person | Started at | Ended at |
 | ---: | ---: | :--- | :--- | :--- |
@@ -17,11 +17,11 @@
 | 11 | 16 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | [Singapore Open 2017](https://www.worldcubeassociation.org/competitions/SingaporeOpen2017) | [Melbourne Mini Saturday 2022](https://www.worldcubeassociation.org/competitions/MelbourneMiniSaturday2022) |
 | 12 | 16 | [Nguyễn Xuân Đức](https://www.worldcubeassociation.org/persons/2017DUCN01) | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017) | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) |
 | 13 | 16 | [Ngô Minh Đức](https://www.worldcubeassociation.org/persons/2019DUCN01) | [Ha Noi Cube Day 2019](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2019) | [Hanoi Big Cubes 2026](https://www.worldcubeassociation.org/competitions/HanoiBigCubes2026) |
-| 14 | 16 | [Đặng Hoàng Sơn](https://www.worldcubeassociation.org/persons/2023SOND02) | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) |
-| 15 | 15 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | [Da Nang Open 2018](https://www.worldcubeassociation.org/competitions/DaNangOpen2018) | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024) |
-| 16 | 15 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) | [Ha Noi Open 2018](https://www.worldcubeassociation.org/competitions/HaNoiOpen2018) | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024) |
-| 17 | 15 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |  |
-| 18 | 15 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) | [Bay Area Speedcubin' 30 2022](https://www.worldcubeassociation.org/competitions/BayAreaSpeedcubin302022) |  |
+| 14 | 16 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) | [Bay Area Speedcubin' 30 2022](https://www.worldcubeassociation.org/competitions/BayAreaSpeedcubin302022) |  |
+| 15 | 16 | [Đặng Hoàng Sơn](https://www.worldcubeassociation.org/persons/2023SOND02) | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) |
+| 16 | 15 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | [Da Nang Open 2018](https://www.worldcubeassociation.org/competitions/DaNangOpen2018) | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024) |
+| 17 | 15 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) | [Ha Noi Open 2018](https://www.worldcubeassociation.org/competitions/HaNoiOpen2018) | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024) |
+| 18 | 15 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |  |
 | 19 | 14 | [Trần Duy Lợi](https://www.worldcubeassociation.org/persons/2017LOIT01) | [Ho Chi Minh Warm Up 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhWarmUp2017) |  |
 | 20 | 14 | [Mai Đức Nghĩa](https://www.worldcubeassociation.org/persons/2022NGHI01) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |
 | 21 | 14 | [Hồ Đức Minh](https://www.worldcubeassociation.org/persons/2022MINH04) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |

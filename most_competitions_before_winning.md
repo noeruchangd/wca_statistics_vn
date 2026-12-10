@@ -1,7 +1,7 @@
 ## Most competitions before winning
 
 *Note: Only those competitions count, which held the given event.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### 3x3x3 Cube
@@ -206,7 +206,8 @@
 
 | # | Competitions | Person | First win |
 | ---: | ---: | :--- | :--- |
-| 1 | 0 | [Hồ Phú Nhật](https://www.worldcubeassociation.org/persons/2023NHAT01) | [Vietnam Championship 2024](https://www.worldcubeassociation.org/competitions/VietnamChampionship2024) |
+| 1 | 5 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | [Shhh Seattle Fall 2026](https://www.worldcubeassociation.org/competitions/ShhhSeattleFall2026) |
+| 2 | 0 | [Hồ Phú Nhật](https://www.worldcubeassociation.org/persons/2023NHAT01) | [Vietnam Championship 2024](https://www.worldcubeassociation.org/competitions/VietnamChampionship2024) |
 
 ### 3x3x3 Multi-Blind
 

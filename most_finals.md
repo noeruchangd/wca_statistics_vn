@@ -1,10 +1,10 @@
 ## Most finals
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | # | Finals | Person |
 | ---: | ---: | :--- |
-| 1 | 207 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
+| 1 | 211 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
 | 2 | 180 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) |
 | 3 | 160 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) |
 | 4 | 145 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) |

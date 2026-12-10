@@ -1,11 +1,11 @@
 ## Most days potentially spent at competitions
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | # | Days | Person | Competitions |
 | ---: | ---: | :--- | ---: |
 | 1 | 71 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | 40 |
-| 2 | 66 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 38 |
+| 2 | 67 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 39 |
 | 3 | 65 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | 34 |
 | 4 | 63 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) | 41 |
 | 5 | 52 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | 32 |

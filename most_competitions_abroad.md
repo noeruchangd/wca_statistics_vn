@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | # | Competitions | Person |
 | ---: | ---: | :--- |
@@ -10,10 +10,10 @@
 | 4 | 25 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) |
 | 5 | 24 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) |
 | 6 | 24 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) |
-| 7 | 20 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
-| 8 | 19 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
+| 7 | 20 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
+| 8 | 20 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
 | 9 | 18 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) |
-| 10 | 15 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) |
+| 10 | 16 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) |
 | 11 | 14 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
 | 12 | 13 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) |
 | 13 | 11 | [Khang Tran](https://www.worldcubeassociation.org/persons/2016TRAN09) |

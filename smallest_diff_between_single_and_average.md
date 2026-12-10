@@ -1,7 +1,7 @@
 ## Smallest difference between a single and an average
 
 *Note: FMC is ignored because values are integers, thus it's likely to get the same single and average.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### 3x3x3 Cube
@@ -104,10 +104,10 @@
 | 4 | 3.03 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 23.34 | 26.37 | [Quiet Seattle November 2025](https://www.worldcubeassociation.org/competitions/QuietSeattleNovember2025/results/by_person#2019HUNG16) |
 | 5 | 3.37 | [Hoàng Quang Khải](https://www.worldcubeassociation.org/persons/2022KHAI01) | 32.97 | 36.34 | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026/results/by_person#2022KHAI01) |
 | 6 | 4.17 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 26.73 | 30.90 | [NxN in Hanoi 2025](https://www.worldcubeassociation.org/competitions/NxNinHanoi2025/results/by_person#2019HUNG16) |
-| 7 | 5.48 | [Nguyen Dao Quoc Anh](https://www.worldcubeassociation.org/persons/2016ANHN02) | 38.72 | 44.20 | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026/results/by_person#2016ANHN02) |
-| 8 | 5.67 | [Anh Tuan Huynh](https://www.worldcubeassociation.org/persons/2025HUYN02) | 2:37.09 | 2:42.76 | [Poly Cubed at Pomona 2025](https://www.worldcubeassociation.org/competitions/PolyCubedatPomona2025/results/by_person#2025HUYN02) |
-| 9 | 5.90 | [Hoàng Quang Khải](https://www.worldcubeassociation.org/persons/2022KHAI01) | 26.13 | 32.03 | [Vietnam Championship 2024](https://www.worldcubeassociation.org/competitions/VietnamChampionship2024/results/by_person#2022KHAI01) |
-| 10 | 6.66 | [Hồ Phú Nhật](https://www.worldcubeassociation.org/persons/2023NHAT01) | 31.20 | 37.86 | [Hanoi Winter 2024](https://www.worldcubeassociation.org/competitions/HanoiWinter2024/results/by_person#2023NHAT01) |
+| 7 | 4.88 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 24.07 | 28.95 | [Shhh Seattle Fall 2026](https://www.worldcubeassociation.org/competitions/ShhhSeattleFall2026/results/by_person#2019HUNG16) |
+| 8 | 5.48 | [Nguyen Dao Quoc Anh](https://www.worldcubeassociation.org/persons/2016ANHN02) | 38.72 | 44.20 | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026/results/by_person#2016ANHN02) |
+| 9 | 5.67 | [Anh Tuan Huynh](https://www.worldcubeassociation.org/persons/2025HUYN02) | 2:37.09 | 2:42.76 | [Poly Cubed at Pomona 2025](https://www.worldcubeassociation.org/competitions/PolyCubedatPomona2025/results/by_person#2025HUYN02) |
+| 10 | 5.90 | [Hoàng Quang Khải](https://www.worldcubeassociation.org/persons/2022KHAI01) | 26.13 | 32.03 | [Vietnam Championship 2024](https://www.worldcubeassociation.org/competitions/VietnamChampionship2024/results/by_person#2022KHAI01) |
 
 ### 3x3x3 One-Handed
 
