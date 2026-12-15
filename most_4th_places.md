@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | # | 4th places | Person |
 | ---: | ---: | :--- |
@@ -102,7 +102,7 @@
 | 95 | 2 | [La Văn Tiến](https://www.worldcubeassociation.org/persons/2013TINL01) |
 | 96 | 1 | [Nguyen Quang Huy](https://www.worldcubeassociation.org/persons/2017HUYN10) |
 | 97 | 1 | [Trần Tuấn Kiệt](https://www.worldcubeassociation.org/persons/2017KIET03) |
-| 98 | 1 | [Nguyễn Vũ Năng](https://www.worldcubeassociation.org/persons/2025NANG01) |
+| 98 | 1 | [Minh Huynh](https://www.worldcubeassociation.org/persons/2023HUYN06) |
 | 99 | 1 | [Vũ Hồng Quang](https://www.worldcubeassociation.org/persons/2020QUAN03) |
 | 100 | 1 | [Lê Mạnh Huy](https://www.worldcubeassociation.org/persons/2022HUYL01) |
 

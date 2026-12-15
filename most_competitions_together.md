@@ -1,6 +1,6 @@
 ## Most competitions together
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | # | Shared competitions | Pair |
 | ---: | ---: | :--- |

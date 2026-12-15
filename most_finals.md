@@ -1,6 +1,6 @@
 ## Most finals
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | # | Finals | Person |
 | ---: | ---: | :--- |
@@ -26,9 +26,9 @@
 | 20 | 70 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) |
 | 21 | 69 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) |
 | 22 | 67 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) |
-| 23 | 65 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) |
-| 24 | 63 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) |
-| 25 | 61 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 23 | 66 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 24 | 65 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) |
+| 25 | 63 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) |
 | 26 | 60 | [Nguyễn Thành Đạt](https://www.worldcubeassociation.org/persons/2020DATN02) |
 | 27 | 60 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) |
 | 28 | 58 | [Nguyễn Tài Đức](https://www.worldcubeassociation.org/persons/2010NGUY38) |

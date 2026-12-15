@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | # | Competitions | Person |
 | ---: | ---: | :--- |
@@ -14,7 +14,7 @@
 | 8 | 20 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
 | 9 | 18 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) |
 | 10 | 16 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) |
-| 11 | 14 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 11 | 15 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
 | 12 | 13 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) |
 | 13 | 11 | [Khang Tran](https://www.worldcubeassociation.org/persons/2016TRAN09) |
 | 14 | 11 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) |
@@ -27,7 +27,7 @@
 | 21 | 8 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) |
 | 22 | 8 | [Shin Nguyen](https://www.worldcubeassociation.org/persons/2024NGUY44) |
 | 23 | 7 | [Trần Anh Sơn](https://www.worldcubeassociation.org/persons/2018SONT03) |
-| 24 | 6 | [Minh Huynh](https://www.worldcubeassociation.org/persons/2023HUYN06) |
+| 24 | 7 | [Minh Huynh](https://www.worldcubeassociation.org/persons/2023HUYN06) |
 | 25 | 5 | [Alex Nguyen](https://www.worldcubeassociation.org/persons/2025NGUY04) |
 | 26 | 5 | [Bach Nguyen](https://www.worldcubeassociation.org/persons/2025NGUY39) |
 | 27 | 5 | [Vuong Gia Khang Nguyen](https://www.worldcubeassociation.org/persons/2026NGUY23) |

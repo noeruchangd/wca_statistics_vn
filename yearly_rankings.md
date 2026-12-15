@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -53,7 +53,7 @@
 
 | # | Person | Result | Competition | Details |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **1.47** | [Cube Against Cancer - OC 2026](https://www.worldcubeassociation.org/competitions/CubeAgainstCancerOC2026) | 1.28, 1.40, 1.49, 1.52, 1.86 |
+| 1 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **1.44** | [Huntington Park Fall 2026](https://www.worldcubeassociation.org/competitions/HuntingtonParkFall2026) | 1.55, 1.32, 1.28, 1.44, 3.56 |
 | 2 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1.53** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 1.17, 1.27, 1.92, 4.20, 1.39 |
 | 3 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) | **1.73** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 1.27, 1.53, 2.23, 1.82, 1.84 |
 | 4 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **1.77** | [Tacoma Fall 2026](https://www.worldcubeassociation.org/competitions/TacomaFall2026) | 0.93, 2.17, 3.63, 2.07, 1.07 |
