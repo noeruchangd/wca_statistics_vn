@@ -1,6 +1,6 @@
 ## Biggest rounds in Vietnam
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### 3x3x3 Cube
@@ -30,8 +30,8 @@
 | 6 | 125 | [HCMC Cubing Autumn 2024](https://www.worldcubeassociation.org/competitions/HCMCCubingAutumn2024) |
 | 7 | 122 | [Ho Chi Minh City Warm Up 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhCityWarmUp2022) |
 | 8 | 121 | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |
-| 9 | 108 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
-| 10 | 104 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
+| 9 | 121 | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026) |
+| 10 | 108 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
 
 ### 4x4x4 Cube
 
@@ -133,10 +133,10 @@
 | 4 | 118 | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023) |
 | 5 | 109 | [Hanoi Summer 2023](https://www.worldcubeassociation.org/competitions/HanoiSummer2023) |
 | 6 | 91 | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) |
-| 7 | 85 | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |
-| 8 | 84 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
-| 9 | 79 | [Ho Chi Minh Open 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2022) |
-| 10 | 78 | [HCMC Cubing Autumn 2024](https://www.worldcubeassociation.org/competitions/HCMCCubingAutumn2024) |
+| 7 | 87 | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026) |
+| 8 | 85 | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |
+| 9 | 84 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
+| 10 | 79 | [Ho Chi Minh Open 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2022) |
 
 ### Megaminx
 
@@ -162,11 +162,11 @@
 | 3 | 99 | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) |
 | 4 | 93 | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023) |
 | 5 | 75 | [Hanoi Summer 2023](https://www.worldcubeassociation.org/competitions/HanoiSummer2023) |
-| 6 | 65 | [HCMC Cubing Autumn 2024](https://www.worldcubeassociation.org/competitions/HCMCCubingAutumn2024) |
-| 7 | 61 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
-| 8 | 59 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) |
-| 9 | 58 | [Ho Chi Minh Open 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2022) |
-| 10 | 56 | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) |
+| 6 | 71 | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026) |
+| 7 | 65 | [HCMC Cubing Autumn 2024](https://www.worldcubeassociation.org/competitions/HCMCCubingAutumn2024) |
+| 8 | 61 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
+| 9 | 59 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) |
+| 10 | 58 | [Ho Chi Minh Open 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2022) |
 
 ### Clock
 
@@ -175,13 +175,13 @@
 | 1 | 70 | [Vietnam Championship 2024](https://www.worldcubeassociation.org/competitions/VietnamChampionship2024) |
 | 2 | 67 | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025) |
 | 3 | 52 | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023) |
-| 4 | 49 | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) |
-| 5 | 39 | [HCMC Cubing Autumn 2024](https://www.worldcubeassociation.org/competitions/HCMCCubingAutumn2024) |
-| 6 | 38 | [Hanoi Summer 2025](https://www.worldcubeassociation.org/competitions/HanoiSummer2025) |
-| 7 | 35 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) |
-| 8 | 32 | [Hanoi Summer 2023](https://www.worldcubeassociation.org/competitions/HanoiSummer2023) |
-| 9 | 28 | [HCMC VNC Warm Up 2025](https://www.worldcubeassociation.org/competitions/HCMCVNCWarmUp2025) |
-| 10 | 22 | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) |
+| 4 | 51 | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026) |
+| 5 | 49 | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) |
+| 6 | 39 | [HCMC Cubing Autumn 2024](https://www.worldcubeassociation.org/competitions/HCMCCubingAutumn2024) |
+| 7 | 38 | [Hanoi Summer 2025](https://www.worldcubeassociation.org/competitions/HanoiSummer2025) |
+| 8 | 35 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) |
+| 9 | 32 | [Hanoi Summer 2023](https://www.worldcubeassociation.org/competitions/HanoiSummer2023) |
+| 10 | 28 | [HCMC VNC Warm Up 2025](https://www.worldcubeassociation.org/competitions/HCMCVNCWarmUp2025) |
 
 ### Skewb
 
@@ -191,12 +191,12 @@
 | 2 | 85 | [Vietnam Championship 2024](https://www.worldcubeassociation.org/competitions/VietnamChampionship2024) |
 | 3 | 79 | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) |
 | 4 | 68 | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023) |
-| 5 | 53 | [Hanoi Summer 2023](https://www.worldcubeassociation.org/competitions/HanoiSummer2023) |
-| 6 | 48 | [Hanoi Summer 2025](https://www.worldcubeassociation.org/competitions/HanoiSummer2025) |
-| 7 | 48 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
-| 8 | 48 | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017) |
-| 9 | 46 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) |
-| 10 | 45 | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |
+| 5 | 59 | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026) |
+| 6 | 53 | [Hanoi Summer 2023](https://www.worldcubeassociation.org/competitions/HanoiSummer2023) |
+| 7 | 48 | [Hanoi Summer 2025](https://www.worldcubeassociation.org/competitions/HanoiSummer2025) |
+| 8 | 48 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
+| 9 | 48 | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017) |
+| 10 | 46 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) |
 
 ### Square-1
 

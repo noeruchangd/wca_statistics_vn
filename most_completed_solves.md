@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Competition
@@ -15,18 +15,18 @@
 | 6 | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) | **4234** | 4386 |
 | 7 | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) | **4103** | 4219 |
 | 8 | [Hanoi Summer 2023](https://www.worldcubeassociation.org/competitions/HanoiSummer2023) | **4044** | 4208 |
-| 9 | [Hanoi Summer 2025](https://www.worldcubeassociation.org/competitions/HanoiSummer2025) | **3439** | 3595 |
-| 10 | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) | **3401** | 3531 |
-| 11 | [Ho Chi Minh Open 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2022) | **2964** | 3032 |
-| 12 | [Ho Chi Minh City Warm Up 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhCityWarmUp2022) | **2865** | 2912 |
-| 13 | [HCMC VNC Warm Up 2025](https://www.worldcubeassociation.org/competitions/HCMCVNCWarmUp2025) | **2849** | 2965 |
-| 14 | [Ho Chi Minh Open 2018](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2018) | **2769** | 2842 |
-| 15 | [Ha Noi Championship 2019](https://www.worldcubeassociation.org/competitions/HaNoiChampionship2019) | **2654** | 2733 |
-| 16 | [Ho Chi Minh City Open 2019](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2019) | **2647** | 2697 |
-| 17 | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026) | **2539** | 2677 |
-| 18 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) | **2492** | 2592 |
-| 19 | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017) | **2446** | 2505 |
-| 20 | [Ho Chi Minh Spring 2024](https://www.worldcubeassociation.org/competitions/HoChiMinhSpring2024) | **2335** | 2391 |
+| 9 | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026) | **3911** | 4082 |
+| 10 | [Hanoi Summer 2025](https://www.worldcubeassociation.org/competitions/HanoiSummer2025) | **3439** | 3595 |
+| 11 | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) | **3401** | 3531 |
+| 12 | [Ho Chi Minh Open 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2022) | **2964** | 3032 |
+| 13 | [Ho Chi Minh City Warm Up 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhCityWarmUp2022) | **2865** | 2912 |
+| 14 | [HCMC VNC Warm Up 2025](https://www.worldcubeassociation.org/competitions/HCMCVNCWarmUp2025) | **2849** | 2965 |
+| 15 | [Ho Chi Minh Open 2018](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2018) | **2769** | 2842 |
+| 16 | [Ha Noi Championship 2019](https://www.worldcubeassociation.org/competitions/HaNoiChampionship2019) | **2654** | 2733 |
+| 17 | [Ho Chi Minh City Open 2019](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2019) | **2647** | 2697 |
+| 18 | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026) | **2539** | 2677 |
+| 19 | [Hanoi CSP Open 2026](https://www.worldcubeassociation.org/competitions/HanoiCSPOpen2026) | **2492** | 2592 |
+| 20 | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017) | **2446** | 2505 |
 
 ### Person
 
@@ -37,12 +37,12 @@
 | 3 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | **1612** | 1648 |
 | 4 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) | **1593** | 1641 |
 | 5 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | **1397** | 1479 |
-| 6 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | **1261** | 1265 |
-| 7 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1252** | 1323 |
-| 8 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | **1223** | 1251 |
-| 9 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | **1215** | 1251 |
-| 10 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) | **1085** | 1097 |
-| 11 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | **1077** | 1108 |
+| 6 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | **1278** | 1316 |
+| 7 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | **1261** | 1265 |
+| 8 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1252** | 1323 |
+| 9 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | **1223** | 1251 |
+| 10 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) | **1149** | 1162 |
+| 11 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | **1109** | 1143 |
 | 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **933** | 941 |
 | 13 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **919** | 961 |
 | 14 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | **844** | 860 |
@@ -57,8 +57,8 @@
 
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
-| 1 | 2024 | **27794** | 28805 |
-| 2 | 2026 | **24011** | 25073 |
+| 1 | 2026 | **27941** | 29175 |
+| 2 | 2024 | **27794** | 28805 |
 | 3 | 2025 | **17349** | 18066 |
 | 4 | 2023 | **15710** | 16203 |
 | 5 | 2022 | **14897** | 15268 |
@@ -80,19 +80,19 @@
 
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
-| 1 | 3x3x3 Cube | **51568** | 52600 |
-| 2 | 2x2x2 Cube | **27166** | 27877 |
-| 3 | 4x4x4 Cube | **16400** | 16856 |
-| 4 | 3x3x3 One-Handed | **15748** | 16158 |
-| 5 | Pyraminx | **9735** | 9998 |
+| 1 | 3x3x3 Cube | **52746** | 53800 |
+| 2 | 2x2x2 Cube | **28049** | 28777 |
+| 3 | 4x4x4 Cube | **16744** | 17215 |
+| 4 | 3x3x3 One-Handed | **16462** | 16884 |
+| 5 | Pyraminx | **10026** | 10308 |
 | 6 | 5x5x5 Cube | **8130** | 8326 |
-| 7 | Skewb | **6970** | 7166 |
-| 8 | Clock | **2557** | 2970 |
+| 7 | Skewb | **7218** | 7421 |
+| 8 | Clock | **2806** | 3255 |
 | 9 | Megaminx | **2473** | 2555 |
 | 10 | Square-1 | **1804** | 1881 |
 | 11 | 6x6x6 Cube | **1713** | 1743 |
 | 12 | 7x7x7 Cube | **1362** | 1409 |
-| 13 | 3x3x3 Blindfolded | **570** | 1648 |
+| 13 | 3x3x3 Blindfolded | **593** | 1715 |
 | 14 | Magic | **544** | 618 |
 | 15 | 3x3x3 Fewest Moves | **273** | 386 |
 | 16 | Master Magic | **143** | 150 |

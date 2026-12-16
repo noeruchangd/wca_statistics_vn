@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals at Vietnamese competitions are taken into account.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### 3x3x3 Cube
@@ -30,9 +30,9 @@
 | 5 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 1.88 | **2.25** | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025/results/all#e222_f) | 7 |
 | 6 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 1.83 | **2.26** | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026/results/all#e222_f) | 4 |
 | 7 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 1.91 | **2.26** | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025/results/all#e222_f) | 8 |
-| 8 | [Litao Hao (郝立涛)](https://www.worldcubeassociation.org/persons/2018HAOL01) | 0.80 | **2.30** | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025/results/all#e222_f) | 9 |
-| 9 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 1.87 | **2.33** | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023/results/all#e222_f) | 4 |
-| 10 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) | 1.69 | **2.35** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026/results/all#e222_f) | 4 |
+| 8 | [Sadagattoulla Benjamin](https://www.worldcubeassociation.org/persons/2026BENJ03) | 1.44 | **2.29** | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026/results/all#e222_f) | 4 |
+| 9 | [Litao Hao (郝立涛)](https://www.worldcubeassociation.org/persons/2018HAOL01) | 0.80 | **2.30** | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025/results/all#e222_f) | 9 |
+| 10 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 1.87 | **2.33** | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023/results/all#e222_f) | 4 |
 
 ### 4x4x4 Cube
 
@@ -128,16 +128,16 @@
 
 | # | Person | Single | Average | Competition | Place |
 | ---: | :--- | ---: | ---: | :--- | :--: |
-| 1 | [Nguyễn Hoàng Ân](https://www.worldcubeassociation.org/persons/2017ANNG03) | 11.04 | **11.55** | [HCMC VNC Warm Up 2025](https://www.worldcubeassociation.org/competitions/HCMCVNCWarmUp2025/results/all#e333oh_f) | 4 |
-| 2 | [Trần Quốc Huy](https://www.worldcubeassociation.org/persons/2023HUYT01) | 9.76 | **11.60** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026/results/all#e333oh_c) | 4 |
-| 3 | [Bùi Vĩnh An Tường](https://www.worldcubeassociation.org/persons/2023TUON02) | 11.42 | **11.73** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026/results/all#e333oh_c) | 5 |
-| 4 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) | 10.92 | **11.93** | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026/results/all#e333oh_f) | 4 |
-| 5 | [Nguyễn Hoàng Phúc Vinh](https://www.worldcubeassociation.org/persons/2022VINH03) | 11.42 | **12.08** | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024/results/all#e333oh_f) | 4 |
-| 6 | [Tee Kai Yang](https://www.worldcubeassociation.org/persons/2017YANG59) | 9.16 | **12.10** | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023/results/all#e333oh_f) | 4 |
-| 7 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | 9.33 | **12.17** | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026/results/all#e333oh_c) | 4 |
-| 8 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 10.26 | **12.23** | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025/results/all#e333oh_f) | 4 |
-| 9 | [Nguyễn Hoàng Phúc Vinh](https://www.worldcubeassociation.org/persons/2022VINH03) | 11.14 | **12.26** | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026/results/all#e333oh_c) | 5 |
-| 10 | [Phạm Đăng Khoa](https://www.worldcubeassociation.org/persons/2022KHOA09) | 10.15 | **12.36** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026/results/all#e333oh_f) | 4 |
+| 1 | [Hà Lâm Kiệt](https://www.worldcubeassociation.org/persons/2025KIET02) | 10.48 | **11.41** | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026/results/all#e333oh_f) | 4 |
+| 2 | [Nguyễn Hoàng Ân](https://www.worldcubeassociation.org/persons/2017ANNG03) | 11.04 | **11.55** | [HCMC VNC Warm Up 2025](https://www.worldcubeassociation.org/competitions/HCMCVNCWarmUp2025/results/all#e333oh_f) | 4 |
+| 3 | [Nguyễn Thiện Nhân](https://www.worldcubeassociation.org/persons/2022NHAN05) | 10.65 | **11.57** | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026/results/all#e333oh_f) | 5 |
+| 4 | [Bùi Trương Nhật Huy](https://www.worldcubeassociation.org/persons/2022HUYB02) | 10.80 | **11.57** | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026/results/all#e333oh_f) | 6 |
+| 5 | [Trần Quốc Huy](https://www.worldcubeassociation.org/persons/2023HUYT01) | 9.76 | **11.60** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026/results/all#e333oh_c) | 4 |
+| 6 | [Bùi Vĩnh An Tường](https://www.worldcubeassociation.org/persons/2023TUON02) | 11.42 | **11.73** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026/results/all#e333oh_c) | 5 |
+| 7 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) | 10.92 | **11.93** | [MYHM HaNxNoi 2026](https://www.worldcubeassociation.org/competitions/MYHMHaNxNoi2026/results/all#e333oh_f) | 4 |
+| 8 | [Nguyễn Hoàng Phúc Vinh](https://www.worldcubeassociation.org/persons/2022VINH03) | 11.42 | **12.08** | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024/results/all#e333oh_f) | 4 |
+| 9 | [Tee Kai Yang](https://www.worldcubeassociation.org/persons/2017YANG59) | 9.16 | **12.10** | [Vietnam Championship 2023](https://www.worldcubeassociation.org/competitions/VietnamChampionship2023/results/all#e333oh_f) | 4 |
+| 10 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | 9.33 | **12.17** | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026/results/all#e333oh_c) | 4 |
 
 ### Megaminx
 
@@ -167,7 +167,7 @@
 | 7 | [Zijian Cai (蔡子健)](https://www.worldcubeassociation.org/persons/2017CAIZ03) | 2.76 | **3.36** | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025/results/all#epyram_f) | 6 |
 | 8 | [Yutong Wang (汪宇桐)](https://www.worldcubeassociation.org/persons/2023WANG69) | 2.50 | **3.40** | [Vietnam Championship 2025](https://www.worldcubeassociation.org/competitions/VietnamChampionship2025/results/all#epyram_f) | 7 |
 | 9 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) | 2.59 | **3.40** | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026/results/all#epyram_c) | 4 |
-| 10 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | 2.81 | **3.49** | [Hanoi Summer 2025](https://www.worldcubeassociation.org/competitions/HanoiSummer2025/results/all#epyram_f) | 4 |
+| 10 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) | 2.98 | **3.41** | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026/results/all#epyram_f) | 4 |
 
 ### Clock
 

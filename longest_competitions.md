@@ -1,6 +1,6 @@
 ## Longest competitions in Vietnam
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | # | Days | Competition |
 | ---: | ---: | :--- |

@@ -1,6 +1,6 @@
 ## Most solves before getting a successful BLD attempt
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### 3x3x3 Blindfolded
@@ -10,23 +10,23 @@
 | 1 | 14 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) |
 | 2 | 8 | [Nguyễn Tấn Hưng](https://www.worldcubeassociation.org/persons/2011HANG01) |
 | 3 | 7 | [Dương Minh Nguyên](https://www.worldcubeassociation.org/persons/2018NGUY33) |
-| 4 | 5 | [Trần Sơn Tùng](https://www.worldcubeassociation.org/persons/2010TRAN13) |
-| 5 | 5 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
-| 6 | 5 | [Bùi Hữu Tuệ Minh](https://www.worldcubeassociation.org/persons/2023MINH01) |
-| 7 | 5 | [Nguyễn Khoa Bằng](https://www.worldcubeassociation.org/persons/2020BANG04) |
-| 8 | 5 | [Lê Tuấn Nghĩa](https://www.worldcubeassociation.org/persons/2026NGHI01) |
-| 9 | 5 | [Vũ Dương Nam](https://www.worldcubeassociation.org/persons/2026NAMV02) |
-| 10 | 4 | [Nguyễn Việt Hoàng](https://www.worldcubeassociation.org/persons/2010NGUY44) |
-| 11 | 4 | [Nguyễn Hữu Hoàng Sơn](https://www.worldcubeassociation.org/persons/2012SANN01) |
-| 12 | 4 | [Ngô Tùng Dương](https://www.worldcubeassociation.org/persons/2015DUON01) |
-| 13 | 4 | [Lưu Trần Khiết Quân](https://www.worldcubeassociation.org/persons/2023QUAN06) |
-| 14 | 3 | [Vương Thiện Trung](https://www.worldcubeassociation.org/persons/2014TRUN01) |
-| 15 | 3 | [Lê Thái Duy](https://www.worldcubeassociation.org/persons/2016DUYL01) |
-| 16 | 3 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |
-| 17 | 3 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) |
-| 18 | 3 | [Đặng Hoàng Sơn](https://www.worldcubeassociation.org/persons/2023SOND02) |
-| 19 | 3 | [Si Huy Tran](https://www.worldcubeassociation.org/persons/2026TRAN17) |
-| 20 | 3 | [Nguyễn Hoàng Nhật Anh](https://www.worldcubeassociation.org/persons/2026ANHN04) |
+| 4 | 6 | [Bùi Gia Nguyễn](https://www.worldcubeassociation.org/persons/2024NGUY28) |
+| 5 | 5 | [Trần Sơn Tùng](https://www.worldcubeassociation.org/persons/2010TRAN13) |
+| 6 | 5 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
+| 7 | 5 | [Bùi Hữu Tuệ Minh](https://www.worldcubeassociation.org/persons/2023MINH01) |
+| 8 | 5 | [Nguyễn Khoa Bằng](https://www.worldcubeassociation.org/persons/2020BANG04) |
+| 9 | 5 | [Lê Tuấn Nghĩa](https://www.worldcubeassociation.org/persons/2026NGHI01) |
+| 10 | 5 | [Vũ Dương Nam](https://www.worldcubeassociation.org/persons/2026NAMV02) |
+| 11 | 4 | [Nguyễn Việt Hoàng](https://www.worldcubeassociation.org/persons/2010NGUY44) |
+| 12 | 4 | [Nguyễn Hữu Hoàng Sơn](https://www.worldcubeassociation.org/persons/2012SANN01) |
+| 13 | 4 | [Ngô Tùng Dương](https://www.worldcubeassociation.org/persons/2015DUON01) |
+| 14 | 4 | [Lưu Trần Khiết Quân](https://www.worldcubeassociation.org/persons/2023QUAN06) |
+| 15 | 4 | [Hà Lâm Kiệt](https://www.worldcubeassociation.org/persons/2025KIET02) |
+| 16 | 3 | [Vương Thiện Trung](https://www.worldcubeassociation.org/persons/2014TRUN01) |
+| 17 | 3 | [Lê Thái Duy](https://www.worldcubeassociation.org/persons/2016DUYL01) |
+| 18 | 3 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |
+| 19 | 3 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) |
+| 20 | 3 | [Đặng Hoàng Sơn](https://www.worldcubeassociation.org/persons/2023SOND02) |
 
 ### 4x4x4 Blindfolded
 
