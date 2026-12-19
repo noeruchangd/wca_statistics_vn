@@ -1,6 +1,6 @@
 ## Vietnamese competitors with most competitions in the current year
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | # | Competitions | Person |
 | ---: | ---: | :--- |
