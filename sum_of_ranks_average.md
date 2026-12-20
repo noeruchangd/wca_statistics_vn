@@ -19,13 +19,13 @@
 | 13 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | 712 | 15 | 36 | 8 | 7 | 55 | 46 | 17 | 150 | 4 | 50 | 77 | 197 | 1 | 2 | 18 | 30 |
 | 14 | [Nguyễn Tường Lâm](https://www.worldcubeassociation.org/persons/2023LAMN03) | 759 | 101 | 80 | 83 | 65 | 54 | 42 | 134 | 23 | 16 | 33 | 56 | 12 | 1 | 2 | 28 | 30 |
 | 15 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | 762 | 99 | 25 | 98 | 172 | 127 | 116 | 47 | 8 | 13 | 4 | 3 | 1 | 1 | 2 | 28 | 19 |
-| 16 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) | 826 | 6 | 4 | 10 | 15 | 15 | 41 | 3 | 150 | 62 | 143 | 131 | 186 | 1 | 2 | 28 | 30 |
+| 16 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) | 827 | 6 | 4 | 10 | 15 | 15 | 41 | 3 | 150 | 63 | 143 | 131 | 186 | 1 | 2 | 28 | 30 |
 | 17 | [Trần Ngọc Sơn](https://www.worldcubeassociation.org/persons/2018SONT01) | 851 | 94 | 16 | 104 | 103 | 48 | 54 | 58 | 22 | 82 | 109 | 14 | 99 | 1 | 2 | 16 | 30 |
 | 18 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) | 860 | 30 | 268 | 32 | 22 | 13 | 12 | 52 | 108 | 37 | 56 | 23 | 147 | 1 | 2 | 28 | 30 |
 | 19 | [Đàm Cao Thanh Tùng](https://www.worldcubeassociation.org/persons/2022TUNG03) | 876 | 12 | 71 | 34 | 89 | 150 | 116 | 64 | 62 | 168 | 1 | 41 | 8 | 1 | 2 | 28 | 30 |
 | 20 | [Nguyễn Hoàng Hải](https://www.worldcubeassociation.org/persons/2022HAIN03) | 883 | 46 | 37 | 19 | 17 | 161 | 116 | 34 | 150 | 12 | 14 | 113 | 104 | 1 | 2 | 28 | 30 |
 | 21 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | 930 | 3 | 34 | 2 | 2 | 4 | 9 | 28 | 150 | 168 | 237 | 36 | 197 | 1 | 2 | 28 | 30 |
-| 22 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | 937 | 5 | 15 | 3 | 16 | 39 | 72 | 12 | 150 | 52 | 22 | 294 | 197 | 1 | 2 | 28 | 30 |
+| 22 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | 938 | 5 | 15 | 3 | 16 | 39 | 72 | 12 | 150 | 53 | 22 | 294 | 197 | 1 | 2 | 28 | 30 |
 | 23 | [Phạm Trương Phát](https://www.worldcubeassociation.org/persons/2022PHAT01) | 959 | 122 | 237 | 27 | 6 | 7 | 4 | 238 | 70 | 20 | 44 | 21 | 103 | 1 | 2 | 28 | 30 |
 | 24 | [Hoàng Gia Huy](https://www.worldcubeassociation.org/persons/2023HUYH01) | 993 | 51 | 46 | 72 | 46 | 161 | 116 | 120 | 41 | 168 | 13 | 46 | 53 | 1 | 2 | 28 | 30 |
 | 25 | [Ngô Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2020HIEU01) | 1032 | 248 | 134 | 49 | 26 | 19 | 26 | 101 | 36 | 168 | 144 | 18 | 3 | 1 | 2 | 28 | 30 |
@@ -41,12 +41,12 @@
 | 35 | [Nguyễn Hoàng Quân](https://www.worldcubeassociation.org/persons/2016QUAN01) | 1225 | 33 | 57 | 28 | 76 | 161 | 116 | 149 | 54 | 168 | 35 | 91 | 197 | 1 | 2 | 28 | 30 |
 | 36 | [Nguyễn Anh Khôi](https://www.worldcubeassociation.org/persons/2020KHOI01) | 1232 | 13 | 17 | 94 | 96 | 161 | 116 | 50 | 150 | 168 | 69 | 41 | 197 | 1 | 2 | 28 | 30 |
 | 37 | [Phạm Đăng Khoa](https://www.worldcubeassociation.org/persons/2022KHOA09) | 1269 | 8 | 30 | 12 | 11 | 46 | 116 | 9 | 150 | 9 | 196 | 553 | 69 | 1 | 2 | 28 | 30 |
-| 38 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) | 1285 | 106 | 99 | 114 | 132 | 90 | 104 | 90 | 150 | 54 | 49 | 174 | 63 | 1 | 2 | 28 | 30 |
-| 39 | [Lưu Trần Khiết Quân](https://www.worldcubeassociation.org/persons/2023QUAN06) | 1286 | 53 | 53 | 30 | 32 | 27 | 23 | 237 | 58 | 2 | 123 | 553 | 35 | 1 | 2 | 28 | 30 |
-| 40 | [Nguyễn Nam Phong](https://www.worldcubeassociation.org/persons/2024PHON03) | 1372 | 278 | 211 | 107 | 53 | 26 | 24 | 88 | 90 | 53 | 107 | 221 | 54 | 1 | 2 | 28 | 30 |
+| 38 | [Lưu Trần Khiết Quân](https://www.worldcubeassociation.org/persons/2023QUAN06) | 1286 | 53 | 53 | 30 | 32 | 27 | 23 | 237 | 58 | 2 | 123 | 553 | 35 | 1 | 2 | 28 | 30 |
+| 39 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) | 1286 | 106 | 99 | 114 | 132 | 90 | 104 | 90 | 150 | 55 | 49 | 174 | 63 | 1 | 2 | 28 | 30 |
+| 40 | [Nguyễn Nam Phong](https://www.worldcubeassociation.org/persons/2024PHON03) | 1373 | 278 | 211 | 107 | 53 | 26 | 24 | 88 | 90 | 54 | 107 | 221 | 54 | 1 | 2 | 28 | 30 |
 | 41 | [Nguyễn Xuân Đức](https://www.worldcubeassociation.org/persons/2017DUCN01) | 1380 | 63 | 127 | 37 | 36 | 42 | 53 | 143 | 150 | 168 | 126 | 178 | 197 | 1 | 2 | 28 | 30 |
 | 42 | [Hồ Đức Minh](https://www.worldcubeassociation.org/persons/2022MINH04) | 1388 | 232 | 27 | 249 | 193 | 115 | 102 | 110 | 55 | 168 | 63 | 17 | 21 | 1 | 2 | 28 | 6 |
-| 43 | [Vương Đình Minh Trung](https://www.worldcubeassociation.org/persons/2026TRUN03) | 1407 | 271 | 27 | 36 | 34 | 161 | 116 | 74 | 71 | 59 | 164 | 137 | 197 | 1 | 2 | 28 | 30 |
+| 43 | [Vương Đình Minh Trung](https://www.worldcubeassociation.org/persons/2026TRUN03) | 1408 | 271 | 27 | 36 | 34 | 161 | 116 | 74 | 71 | 60 | 164 | 137 | 197 | 1 | 2 | 28 | 30 |
 | 44 | [Nguyễn Phước Bảo Châu](https://www.worldcubeassociation.org/persons/2024CHAU05) | 1409 | 195 | 84 | 173 | 196 | 161 | 116 | 238 | 76 | 43 | 24 | 38 | 5 | 1 | 2 | 28 | 30 |
 | 45 | [Hoàng Đức Trí](https://www.worldcubeassociation.org/persons/2024TRIH01) | 1412 | 119 | 150 | 120 | 39 | 47 | 43 | 48 | 150 | 168 | 183 | 88 | 197 | 1 | 2 | 28 | 30 |
 | 46 | [Nguyễn Hữu Thông](https://www.worldcubeassociation.org/persons/2017THON01) | 1416 | 106 | 102 | 18 | 54 | 161 | 116 | 34 | 150 | 168 | 112 | 138 | 197 | 1 | 2 | 28 | 30 |
@@ -55,7 +55,7 @@
 | 49 | [Phan Trọng Nghĩa](https://www.worldcubeassociation.org/persons/2018NGHI04) | 1437 | 65 | 106 | 41 | 52 | 38 | 31 | 103 | 98 | 111 | 365 | 175 | 197 | 1 | 2 | 23 | 30 |
 | 50 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) | 1458 | 299 | 207 | 41 | 41 | 16 | 14 | 297 | 7 | 14 | 117 | 320 | 52 | 1 | 2 | 28 | 3 |
 | 51 | [Ngô Quốc Đạt](https://www.worldcubeassociation.org/persons/2022DATN01) | 1479 | 229 | 58 | 21 | 45 | 31 | 44 | 122 | 51 | 44 | 189 | 553 | 32 | 1 | 2 | 28 | 30 |
-| 52 | [Hà Lâm Kiệt](https://www.worldcubeassociation.org/persons/2025KIET02) | 1485 | 19 | 51 | 67 | 408 | 161 | 116 | 7 | 150 | 168 | 62 | 161 | 55 | 1 | 2 | 28 | 30 |
+| 52 | [Hà Lâm Kiệt](https://www.worldcubeassociation.org/persons/2025KIET02) | 1486 | 19 | 51 | 67 | 408 | 161 | 116 | 7 | 150 | 168 | 62 | 161 | 56 | 1 | 2 | 28 | 30 |
 | 53 | [Lê Nguyễn Nhật Minh](https://www.worldcubeassociation.org/persons/2025MINH02) | 1512 | 127 | 232 | 102 | 140 | 66 | 116 | 153 | 60 | 168 | 92 | 120 | 102 | 1 | 2 | 11 | 21 |
 | 54 | [Eu Yan Luong](https://www.worldcubeassociation.org/persons/2022LUON01) | 1513 | 310 | 125 | 115 | 110 | 114 | 116 | 85 | 56 | 69 | 89 | 214 | 50 | 1 | 2 | 28 | 30 |
 | 55 | [Nguyễn Thái Bình Dương](https://www.worldcubeassociation.org/persons/2023DUON03) | 1524 | 246 | 82 | 401 | 203 | 161 | 116 | 82 | 1 | 76 | 20 | 63 | 13 | 1 | 2 | 28 | 30 |
@@ -104,9 +104,9 @@
 | 98 | [Võ Nguyên Phát](https://www.worldcubeassociation.org/persons/2020PHAT02) | 2155 | 65 | 71 | 111 | 408 | 161 | 116 | 63 | 150 | 168 | 32 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 99 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) | 2160 | 226 | 391 | 205 | 64 | 45 | 61 | 278 | 150 | 123 | 372 | 143 | 42 | 1 | 2 | 28 | 30 |
 | 100 | [Nguyễn Ngọc Thủy Tiên](https://www.worldcubeassociation.org/persons/2025TIEN01) | 2187 | 28 | 195 | 47 | 408 | 161 | 116 | 19 | 150 | 168 | 576 | 205 | 57 | 1 | 2 | 28 | 27 |
-| 101 | [Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2019DANG13) | 2216 | 149 | 17 | 337 | 408 | 161 | 116 | 259 | 150 | 168 | 181 | 13 | 197 | 1 | 2 | 28 | 30 |
-| 102 | [Huỳnh Phúc Vĩnh Nguyên](https://www.worldcubeassociation.org/persons/2026NGUY60) | 2219 | 146 | 23 | 836 | 408 | 161 | 116 | 53 | 150 | 168 | 27 | 49 | 22 | 1 | 2 | 28 | 30 |
-| 103 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 2225 | 140 | 213 | 40 | 51 | 36 | 38 | 44 | 150 | 64 | 780 | 553 | 56 | 1 | 2 | 28 | 30 |
+| 101 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 2209 | 140 | 213 | 40 | 51 | 36 | 38 | 44 | 150 | 49 | 780 | 553 | 55 | 1 | 2 | 28 | 30 |
+| 102 | [Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2019DANG13) | 2216 | 149 | 17 | 337 | 408 | 161 | 116 | 259 | 150 | 168 | 181 | 13 | 197 | 1 | 2 | 28 | 30 |
+| 103 | [Huỳnh Phúc Vĩnh Nguyên](https://www.worldcubeassociation.org/persons/2026NGUY60) | 2219 | 146 | 23 | 836 | 408 | 161 | 116 | 53 | 150 | 168 | 27 | 49 | 22 | 1 | 2 | 28 | 30 |
 | 104 | [Nguyễn Việt Thành](https://www.worldcubeassociation.org/persons/2024THAN09) | 2230 | 133 | 168 | 62 | 57 | 65 | 50 | 205 | 150 | 136 | 412 | 535 | 197 | 1 | 2 | 28 | 30 |
 | 105 | [Trần Đỗ Ngọc Thiên](https://www.worldcubeassociation.org/persons/2023THIE03) | 2286 | 128 | 71 | 313 | 408 | 161 | 116 | 309 | 150 | 168 | 112 | 93 | 197 | 1 | 2 | 28 | 30 |
 | 106 | [Phạm Nguyễn Hoàng Duy](https://www.worldcubeassociation.org/persons/2016DUYP01) | 2298 | 41 | 425 | 48 | 30 | 29 | 27 | 24 | 150 | 128 | 586 | 553 | 197 | 1 | 2 | 28 | 30 |
@@ -130,15 +130,15 @@
 | 124 | [Bùi Vĩnh An Tường](https://www.worldcubeassociation.org/persons/2023TUON02) | 2508 | 38 | 43 | 149 | 116 | 161 | 116 | 15 | 150 | 168 | 780 | 553 | 159 | 1 | 2 | 28 | 30 |
 | 125 | [La Tường Phong](https://www.worldcubeassociation.org/persons/2023PHON03) | 2513 | 67 | 146 | 279 | 408 | 161 | 116 | 292 | 20 | 130 | 84 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 126 | [Huỳnh Phong Nam](https://www.worldcubeassociation.org/persons/2017NAMH03) | 2533 | 578 | 154 | 180 | 177 | 124 | 116 | 407 | 114 | 23 | 234 | 169 | 197 | 1 | 2 | 28 | 30 |
-| 127 | [Hoàng Vũ Kiên](https://www.worldcubeassociation.org/persons/2022KIEN01) | 2539 | 91 | 276 | 45 | 408 | 161 | 116 | 119 | 150 | 49 | 780 | 87 | 197 | 1 | 2 | 28 | 30 |
+| 127 | [Hoàng Vũ Kiên](https://www.worldcubeassociation.org/persons/2022KIEN01) | 2540 | 91 | 276 | 45 | 408 | 161 | 116 | 119 | 150 | 50 | 780 | 87 | 197 | 1 | 2 | 28 | 30 |
 | 128 | [Phong Hoang](https://www.worldcubeassociation.org/persons/2023HOAN07) | 2541 | 110 | 177 | 246 | 252 | 161 | 116 | 137 | 150 | 168 | 214 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 129 | [Võ Đăng Quang Kiệt](https://www.worldcubeassociation.org/persons/2018KIET07) | 2551 | 211 | 289 | 68 | 73 | 161 | 116 | 136 | 150 | 168 | 780 | 142 | 197 | 1 | 2 | 28 | 30 |
 | 130 | [Trần Thanh Phong](https://www.worldcubeassociation.org/persons/2016PHON03) | 2552 | 148 | 141 | 64 | 48 | 59 | 58 | 126 | 150 | 168 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 131 | [Ngô Minh Đức](https://www.worldcubeassociation.org/persons/2019DUCN01) | 2560 | 293 | 60 | 251 | 408 | 161 | 116 | 314 | 150 | 168 | 149 | 233 | 197 | 1 | 2 | 28 | 30 |
 | 132 | [Dương Tấn Phát](https://www.worldcubeassociation.org/persons/2023PHAT01) | 2569 | 73 | 202 | 57 | 408 | 161 | 116 | 157 | 150 | 168 | 267 | 553 | 197 | 1 | 2 | 28 | 30 |
-| 133 | [Ninh Nguyễn Phạm Tuân](https://www.worldcubeassociation.org/persons/2018TUAN03) | 2571 | 392 | 142 | 446 | 408 | 161 | 116 | 111 | 150 | 55 | 267 | 190 | 73 | 1 | 2 | 28 | 30 |
+| 133 | [Ninh Nguyễn Phạm Tuân](https://www.worldcubeassociation.org/persons/2018TUAN03) | 2572 | 392 | 142 | 446 | 408 | 161 | 116 | 111 | 150 | 56 | 267 | 190 | 73 | 1 | 2 | 28 | 30 |
 | 134 | [Đỗ Duy Dương](https://www.worldcubeassociation.org/persons/2019DUON06) | 2575 | 558 | 457 | 131 | 102 | 72 | 56 | 299 | 150 | 168 | 290 | 35 | 197 | 1 | 2 | 28 | 30 |
-| 135 | [Nguyễn Thành Thái](https://www.worldcubeassociation.org/persons/2019THAI01) | 2576 | 422 | 470 | 90 | 40 | 9 | 6 | 204 | 150 | 60 | 387 | 481 | 197 | 1 | 2 | 28 | 30 |
+| 135 | [Nguyễn Thành Thái](https://www.worldcubeassociation.org/persons/2019THAI01) | 2577 | 422 | 470 | 90 | 40 | 9 | 6 | 204 | 150 | 61 | 387 | 481 | 197 | 1 | 2 | 28 | 30 |
 | 136 | [Nguyễn Ngọc Lê Hoàng](https://www.worldcubeassociation.org/persons/2018HOAN10) | 2596 | 196 | 229 | 192 | 137 | 161 | 116 | 148 | 150 | 168 | 780 | 62 | 197 | 1 | 2 | 28 | 30 |
 | 137 | [Vũ Minh Duy](https://www.worldcubeassociation.org/persons/2025DUYV01) | 2598 | 85 | 333 | 23 | 25 | 22 | 21 | 940 | 150 | 84 | 170 | 553 | 132 | 1 | 2 | 28 | 30 |
 | 138 | [Lê Phùng Nguyên Khang](https://www.worldcubeassociation.org/persons/2023KHAN41) | 2607 | 288 | 84 | 97 | 82 | 161 | 116 | 127 | 52 | 10 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
@@ -152,7 +152,7 @@
 | 146 | [Hoàng Nhật Minh](https://www.worldcubeassociation.org/persons/2022MINH20) | 2693 | 204 | 259 | 149 | 109 | 161 | 116 | 286 | 150 | 168 | 780 | 127 | 124 | 1 | 2 | 28 | 30 |
 | 147 | [Nguyễn Việt Hoàng](https://www.worldcubeassociation.org/persons/2010NGUY44) | 2702 | 677 | 247 | 299 | 208 | 110 | 78 | 216 | 80 | 85 | 275 | 274 | 93 | 1 | 2 | 28 | 30 |
 | 148 | [Nguyễn Thành Đạt](https://www.worldcubeassociation.org/persons/2018DATN04) | 2708 | 86 | 237 | 288 | 197 | 161 | 116 | 140 | 150 | 168 | 511 | 553 | 41 | 1 | 2 | 28 | 30 |
-| 149 | [Nguyễn Xuân Hiển](https://www.worldcubeassociation.org/persons/2022HIEN05) | 2723 | 611 | 800 | 163 | 135 | 60 | 45 | 199 | 150 | 50 | 137 | 116 | 197 | 1 | 2 | 28 | 30 |
+| 149 | [Nguyễn Xuân Hiển](https://www.worldcubeassociation.org/persons/2022HIEN05) | 2724 | 611 | 800 | 163 | 135 | 60 | 45 | 199 | 150 | 51 | 137 | 116 | 197 | 1 | 2 | 28 | 30 |
 | 150 | [Lê Mạnh Hải](https://www.worldcubeassociation.org/persons/2025HAIL01) | 2726 | 759 | 186 | 324 | 189 | 116 | 90 | 215 | 106 | 168 | 164 | 229 | 120 | 1 | 2 | 28 | 30 |
 | 151 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 2727 | 677 | 183 | 382 | 217 | 96 | 98 | 500 | 82 | 70 | 133 | 183 | 46 | 1 | 2 | 28 | 30 |
 | 152 | [Nguyễn Minh Phúc Hưng](https://www.worldcubeassociation.org/persons/2022HUNG09) | 2731 | 310 | 265 | 130 | 187 | 102 | 116 | 236 | 67 | 168 | 424 | 553 | 113 | 1 | 2 | 28 | 30 |
@@ -164,7 +164,7 @@
 | 158 | [Lê Hoàng Duy](https://www.worldcubeassociation.org/persons/2024DUYL01) | 2784 | 488 | 362 | 125 | 134 | 97 | 116 | 83 | 150 | 126 | 451 | 395 | 197 | 1 | 2 | 28 | 30 |
 | 159 | [Nguyen Duy Long](https://www.worldcubeassociation.org/persons/2025LONG17) | 2797 | 125 | 403 | 128 | 150 | 112 | 95 | 233 | 150 | 168 | 423 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 160 | [Nguyễn Ngọc Phương](https://www.worldcubeassociation.org/persons/2016PHUO01) | 2803 | 623 | 229 | 117 | 118 | 62 | 116 | 277 | 44 | 89 | 318 | 553 | 197 | 1 | 2 | 28 | 30 |
-| 161 | [Nguyễn Quang Thái](https://www.worldcubeassociation.org/persons/2023THAI03) | 2826 | 140 | 123 | 123 | 154 | 161 | 60 | 264 | 150 | 61 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
+| 161 | [Nguyễn Quang Thái](https://www.worldcubeassociation.org/persons/2023THAI03) | 2827 | 140 | 123 | 123 | 154 | 161 | 60 | 264 | 150 | 62 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 162 | [Cao Viết Tùng](https://www.worldcubeassociation.org/persons/2022TUNG01) | 2842 | 20 | 113 | 85 | 408 | 161 | 116 | 31 | 150 | 168 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 163 | [Nguyễn Xuân Nhàn](https://www.worldcubeassociation.org/persons/2023NHAN03) | 2849 | 140 | 287 | 178 | 408 | 161 | 116 | 940 | 75 | 168 | 156 | 109 | 51 | 1 | 2 | 28 | 30 |
 | 164 | [Trần Ngọc Hoàng Phúc](https://www.worldcubeassociation.org/persons/2015PHUC02) | 2850 | 592 | 345 | 241 | 180 | 149 | 116 | 323 | 150 | 168 | 69 | 260 | 197 | 1 | 2 | 28 | 30 |
@@ -176,7 +176,7 @@
 | 170 | [Nguyễn Đức Mạnh](https://www.worldcubeassociation.org/persons/2025MANH01) | 2933 | 32 | 689 | 178 | 408 | 161 | 116 | 69 | 150 | 168 | 510 | 271 | 121 | 1 | 2 | 28 | 30 |
 | 171 | [Trần Huy Hoàng](https://www.worldcubeassociation.org/persons/2024HOAN01) | 2936 | 403 | 204 | 340 | 317 | 161 | 116 | 317 | 150 | 168 | 381 | 228 | 91 | 1 | 2 | 28 | 30 |
 | 172 | [Hoàng Khang Minh](https://www.worldcubeassociation.org/persons/2018MINH16) | 2937 | 72 | 55 | 276 | 408 | 161 | 116 | 75 | 16 | 168 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
-| 173 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 2940 | 422 | 464 | 206 | 104 | 100 | 91 | 691 | 150 | 58 | 247 | 189 | 158 | 1 | 2 | 28 | 30 |
+| 173 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 2941 | 422 | 464 | 206 | 104 | 100 | 91 | 691 | 150 | 59 | 247 | 189 | 158 | 1 | 2 | 28 | 30 |
 | 174 | [Trần Hùng Xuân Thịnh](https://www.worldcubeassociation.org/persons/2016THIN01) | 2946 | 410 | 257 | 222 | 130 | 137 | 116 | 300 | 102 | 168 | 585 | 262 | 197 | 1 | 2 | 28 | 30 |
 | 175 | [Nguyễn Thiên Minh](https://www.worldcubeassociation.org/persons/2022MINH12) | 2947 | 396 | 129 | 112 | 90 | 49 | 64 | 711 | 150 | 168 | 595 | 226 | 197 | 1 | 2 | 28 | 30 |
 | 176 | [Phung Gia Bao](https://www.worldcubeassociation.org/persons/2017BAOP01) | 2951 | 338 | 121 | 465 | 408 | 161 | 116 | 245 | 150 | 168 | 393 | 129 | 197 | 1 | 2 | 28 | 30 |
@@ -185,10 +185,10 @@
 | 179 | [Lưu Vũ Thái Linh](https://www.worldcubeassociation.org/persons/2018LINH11) | 2984 | 299 | 135 | 268 | 219 | 161 | 116 | 260 | 150 | 168 | 780 | 171 | 197 | 1 | 2 | 28 | 30 |
 | 180 | [Chu Tiến Đạt](https://www.worldcubeassociation.org/persons/2019DATC01) | 2998 | 171 | 61 | 509 | 292 | 161 | 116 | 186 | 150 | 168 | 469 | 458 | 197 | 1 | 2 | 28 | 30 |
 | 181 | [Phan Đình Huy](https://www.worldcubeassociation.org/persons/2022HUYP01) | 3007 | 510 | 241 | 228 | 192 | 161 | 101 | 384 | 128 | 118 | 438 | 249 | 197 | 1 | 2 | 28 | 30 |
-| 182 | [Nguyen Dao Quoc Anh](https://www.worldcubeassociation.org/persons/2016ANHN02) | 3008 | 616 | 186 | 207 | 142 | 119 | 97 | 486 | 150 | 51 | 435 | 432 | 72 | 1 | 1 | 6 | 8 |
+| 182 | [Nguyen Dao Quoc Anh](https://www.worldcubeassociation.org/persons/2016ANHN02) | 3009 | 616 | 186 | 207 | 142 | 119 | 97 | 486 | 150 | 52 | 435 | 432 | 72 | 1 | 1 | 6 | 8 |
 | 183 | [Nguyễn Trần Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2024HIEU04) | 3022 | 124 | 394 | 409 | 408 | 161 | 116 | 38 | 150 | 168 | 244 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 184 | [Nguyễn Tấn Gia Nguyên](https://www.worldcubeassociation.org/persons/2022NGUY26) | 3025 | 396 | 370 | 478 | 408 | 161 | 116 | 145 | 150 | 168 | 147 | 387 | 39 | 1 | 2 | 28 | 30 |
-| 185 | [Huỳnh Bá Tùng](https://www.worldcubeassociation.org/persons/2015TUNG01) | 3028 | 835 | 333 | 403 | 194 | 106 | 93 | 544 | 88 | 57 | 112 | 78 | 125 | 1 | 2 | 28 | 30 |
+| 185 | [Huỳnh Bá Tùng](https://www.worldcubeassociation.org/persons/2015TUNG01) | 3029 | 835 | 333 | 403 | 194 | 106 | 93 | 544 | 88 | 58 | 112 | 78 | 125 | 1 | 2 | 28 | 30 |
 | 186 | [Biện Nguyễn Vinh Hiển](https://www.worldcubeassociation.org/persons/2022HIEN01) | 3029 | 87 | 88 | 269 | 212 | 161 | 116 | 188 | 150 | 168 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 187 | [Nguyễn Mạnh Chí](https://www.worldcubeassociation.org/persons/2023CHIN09) | 3031 | 362 | 320 | 442 | 408 | 161 | 116 | 410 | 150 | 168 | 54 | 292 | 88 | 1 | 2 | 28 | 30 |
 | 188 | [Đặng Minh Hà](https://www.worldcubeassociation.org/persons/2022HADA01) | 3034 | 161 | 274 | 80 | 408 | 161 | 116 | 42 | 150 | 168 | 735 | 528 | 151 | 1 | 2 | 28 | 30 |
