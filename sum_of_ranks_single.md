@@ -6,7 +6,7 @@
 | ---: | :--- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | 1 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 143 | 1 | 4 | 1 | 1 | 1 | 1 | 7 | 4 | 1 | 10 | 40 | 37 | 1 | 4 | 2 | 16 | 12 |
 | 2 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 354 | 18 | 2 | 38 | 28 | 21 | 22 | 46 | 32 | 33 | 13 | 24 | 30 | 8 | 4 | 20 | 2 | 13 |
-| 3 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 358 | 7 | 7 | 6 | 19 | 18 | 19 | 16 | 6 | 15 | 29 | 17 | 39 | 11 | 4 | 48 | 76 | 21 |
+| 3 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 357 | 7 | 7 | 6 | 19 | 18 | 19 | 16 | 6 | 14 | 29 | 17 | 39 | 11 | 4 | 48 | 76 | 21 |
 | 4 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | 397 | 4 | 9 | 15 | 3 | 12 | 18 | 4 | 85 | 6 | 25 | 7 | 33 | 11 | 4 | 111 | 29 | 21 |
 | 5 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | 439 | 18 | 10 | 3 | 5 | 3 | 4 | 29 | 37 | 18 | 42 | 27 | 174 | 11 | 4 | 15 | 18 | 21 |
 | 6 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | 441 | 2 | 53 | 14 | 15 | 8 | 7 | 14 | 14 | 30 | 24 | 9 | 120 | 11 | 4 | 81 | 14 | 21 |
