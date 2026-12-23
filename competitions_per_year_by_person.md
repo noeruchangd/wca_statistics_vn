@@ -1,6 +1,6 @@
 ## Competitions per year by person
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | Competitions per year | Competitions | Years | Person |
 | ---: | ---: | ---: | ---: | :--- |
@@ -23,8 +23,8 @@
 | 17 | 3.99 | 5 | 1.25 | [Nguyễn Hà Duệ Minh](https://www.worldcubeassociation.org/persons/2025MINH05) |
 | 18 | 3.99 | 5 | 1.25 | [Đỗ Mạnh Trung](https://www.worldcubeassociation.org/persons/2025TRUN01) |
 | 19 | 3.89 | 11 | 2.83 | [Thanh Minh Nguyen](https://www.worldcubeassociation.org/persons/2024NGUY10) |
-| 20 | 3.70 | 5 | 1.35 | [Mai Nam Viet](https://www.worldcubeassociation.org/persons/2025VIET01) |
-| 21 | 3.61 | 16 | 4.43 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 20 | 3.84 | 17 | 4.43 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 21 | 3.70 | 5 | 1.35 | [Mai Nam Viet](https://www.worldcubeassociation.org/persons/2025VIET01) |
 | 22 | 3.61 | 16 | 4.44 | [Nguyễn Đức Dương](https://www.worldcubeassociation.org/persons/2022DUON05) |
 | 23 | 3.45 | 10 | 2.90 | [Vũ Đức Minh](https://www.worldcubeassociation.org/persons/2024MINH02) |
 | 24 | 3.42 | 16 | 4.68 | [Nguyen Pham](https://www.worldcubeassociation.org/persons/2022PHAM02) |
@@ -38,9 +38,9 @@
 | 32 | 3.19 | 4 | 1.25 | [Trần Nhật Minh](https://www.worldcubeassociation.org/persons/2025MINH06) |
 | 33 | 3.16 | 14 | 4.44 | [Mai Đức Nghĩa](https://www.worldcubeassociation.org/persons/2022NGHI01) |
 | 34 | 3.16 | 14 | 4.44 | [Hồ Đức Minh](https://www.worldcubeassociation.org/persons/2022MINH04) |
-| 35 | 3.11 | 8 | 2.58 | [Nguyễn Ngọc Đức](https://www.worldcubeassociation.org/persons/2024DUCN03) |
-| 36 | 3.09 | 26 | 8.42 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) |
-| 37 | 3.03 | 24 | 7.92 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 35 | 3.16 | 25 | 7.92 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 36 | 3.11 | 8 | 2.58 | [Nguyễn Ngọc Đức](https://www.worldcubeassociation.org/persons/2024DUCN03) |
+| 37 | 3.09 | 26 | 8.42 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) |
 | 38 | 3.02 | 5 | 1.66 | [Vũ Minh Duy](https://www.worldcubeassociation.org/persons/2025DUYV01) |
 | 39 | 3.02 | 5 | 1.66 | [Phí Việt Khoa](https://www.worldcubeassociation.org/persons/2025KHOA01) |
 | 40 | 3.02 | 5 | 1.66 | [Lê Nguyễn Nhật Minh](https://www.worldcubeassociation.org/persons/2025MINH02) |

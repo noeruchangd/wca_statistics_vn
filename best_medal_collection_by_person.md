@@ -1,7 +1,7 @@
 ## Best medal collection by person
 
 *Note: *
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | Person | Gold | Silver | Bronze | Total |
 | ---: | :--- | :--: | :--: | :--: | :--: |
@@ -22,11 +22,11 @@
 | 15 | [Nguyễn Hồ Nam](https://www.worldcubeassociation.org/persons/2017NAMN03) | **9** | 3 | 3 | 15 |
 | 16 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | **8** | 20 | 21 | 49 |
 | 17 | [Lê Minh Cường](https://www.worldcubeassociation.org/persons/2011LEMI02) | **8** | 0 | 0 | 8 |
-| 18 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | **7** | 2 | 7 | 16 |
-| 19 | [Đoàn Văn Danh](https://www.worldcubeassociation.org/persons/2015DANH01) | **7** | 1 | 3 | 11 |
-| 20 | [Nguyễn Thành Thái](https://www.worldcubeassociation.org/persons/2019THAI01) | **7** | 1 | 1 | 9 |
-| 21 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) | **6** | 13 | 11 | 30 |
-| 22 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **6** | 12 | 7 | 25 |
+| 18 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **7** | 14 | 7 | 28 |
+| 19 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | **7** | 2 | 7 | 16 |
+| 20 | [Đoàn Văn Danh](https://www.worldcubeassociation.org/persons/2015DANH01) | **7** | 1 | 3 | 11 |
+| 21 | [Nguyễn Thành Thái](https://www.worldcubeassociation.org/persons/2019THAI01) | **7** | 1 | 1 | 9 |
+| 22 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) | **6** | 13 | 11 | 30 |
 | 23 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **5** | 13 | 15 | 33 |
 | 24 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | **5** | 9 | 11 | 25 |
 | 25 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | **5** | 5 | 10 | 20 |

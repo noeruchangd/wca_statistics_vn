@@ -7,7 +7,7 @@
       Here we use α = 0.8, meaning that the average emphasizes last ~5 results
       (weight of results older than 5 is around 1/3 in total and decreases quickly for particular results).
       People with less than 5 averages are ignored (as there's not much data to base on).*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -16,7 +16,7 @@
 | ---: | ---: | :--- |
 | 1 | 6.25 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
 | 2 | 6.25 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) |
-| 3 | 6.88 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 3 | 6.81 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
 | 4 | 7.38 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) |
 | 5 | 7.41 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) |
 | 6 | 7.51 | [Trần Quốc Huy](https://www.worldcubeassociation.org/persons/2023HUYT01) |
@@ -69,7 +69,7 @@
 
 | # | Moving average | Person |
 | ---: | ---: | :--- |
-| 1 | 2.02 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 1 | 1.87 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
 | 2 | 2.19 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
 | 3 | 2.19 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |
 | 4 | 2.28 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) |
@@ -162,8 +162,8 @@
 | 36 | 37.44 | [Lê Anh Tú](https://www.worldcubeassociation.org/persons/2018TULE01) |
 | 37 | 37.75 | [Đàm Cao Thanh Tùng](https://www.worldcubeassociation.org/persons/2022TUNG03) |
 | 38 | 37.87 | [Trần Đức Nam](https://www.worldcubeassociation.org/persons/2022NAMT01) |
-| 39 | 38.07 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
-| 40 | 38.11 | [Trần Hà Khang](https://www.worldcubeassociation.org/persons/2017KHAN46) |
+| 39 | 38.11 | [Trần Hà Khang](https://www.worldcubeassociation.org/persons/2017KHAN46) |
+| 40 | 38.28 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
 | 41 | 38.53 | [Nguyễn Hồ Nam](https://www.worldcubeassociation.org/persons/2017NAMN03) |
 | 42 | 38.57 | [Phạm Nguyễn Hoàng Duy](https://www.worldcubeassociation.org/persons/2016DUYP01) |
 | 43 | 38.59 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) |
@@ -250,7 +250,7 @@
 | 14 | 2:10.16 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) |
 | 15 | 2:17.66 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) |
 | 16 | 2:20.37 | [Nguyễn Nam Phong](https://www.worldcubeassociation.org/persons/2024PHON03) |
-| 17 | 2:26.36 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 17 | 2:23.13 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
 | 18 | 2:26.87 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) |
 | 19 | 2:30.49 | [Nguyễn Xuân Đức](https://www.worldcubeassociation.org/persons/2017DUCN01) |
 | 20 | 2:35.66 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) |
@@ -366,8 +366,8 @@
 | 5 | 59.25 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) |
 | 6 | 59.58 | [Phạm Trương Phát](https://www.worldcubeassociation.org/persons/2022PHAT01) |
 | 7 | 59.75 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) |
-| 8 | 1:00.85 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) |
-| 9 | 1:01.19 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 8 | 1:00.20 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 9 | 1:00.85 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) |
 | 10 | 1:02.01 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) |
 | 11 | 1:11.30 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) |
 | 12 | 1:16.73 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) |
@@ -375,9 +375,9 @@
 | 14 | 1:20.73 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) |
 | 15 | 1:23.67 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) |
 | 16 | 1:26.39 | [Nguyễn Thành Đạt](https://www.worldcubeassociation.org/persons/2020DATN02) |
-| 17 | 1:30.84 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) |
-| 18 | 1:30.98 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) |
-| 19 | 1:31.90 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 17 | 1:28.91 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 18 | 1:30.84 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) |
+| 19 | 1:30.98 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) |
 | 20 | 1:38.89 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) |
 | 21 | 1:51.74 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) |
 | 22 | 2:13.17 | [Nguyễn Việt Hoàng](https://www.worldcubeassociation.org/persons/2010NGUY44) |
@@ -399,7 +399,7 @@
 | 11 | 4.16 | [Hoàng Gia Huy](https://www.worldcubeassociation.org/persons/2023HUYH01) |
 | 12 | 4.22 | [Bùi Gia Huy](https://www.worldcubeassociation.org/persons/2022HUYB01) |
 | 13 | 4.42 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) |
-| 14 | 4.50 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 14 | 4.44 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
 | 15 | 4.64 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) |
 | 16 | 4.70 | [Nguyễn Thế Lâm](https://www.worldcubeassociation.org/persons/2022LAMN03) |
 | 17 | 4.82 | [Đào Bách Nguyên](https://www.worldcubeassociation.org/persons/2019NGUY05) |
@@ -468,8 +468,8 @@
 | 25 | 11.17 | [Nguyễn Nam Phong](https://www.worldcubeassociation.org/persons/2024PHON03) |
 | 26 | 11.45 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) |
 | 27 | 11.50 | [Đặng Hoàng Sơn](https://www.worldcubeassociation.org/persons/2023SOND02) |
-| 28 | 11.68 | [Nguyễn Thế Lâm](https://www.worldcubeassociation.org/persons/2022LAMN03) |
-| 29 | 11.87 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 28 | 11.52 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 29 | 11.68 | [Nguyễn Thế Lâm](https://www.worldcubeassociation.org/persons/2022LAMN03) |
 | 30 | 12.04 | [Đào Sơn Tùng](https://www.worldcubeassociation.org/persons/2024TUNG01) |
 | 31 | 12.29 | [Bùi Trương Nhật Huy](https://www.worldcubeassociation.org/persons/2022HUYB02) |
 | 32 | 12.34 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) |

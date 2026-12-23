@@ -1,6 +1,6 @@
 ## Sum of national rankings (average)
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | Person | SoR | 333 | 222 | 444 | 555 | 666 | 777 | 333oh | sq1 | minx | pyram | skewb | clock | 444bf | 555bf | 333bf | 333fm |
 | ---: | :--- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
@@ -100,7 +100,7 @@
 | 94 | [Trần Duy Lợi](https://www.worldcubeassociation.org/persons/2017LOIT01) | 2069 | 104 | 89 | 82 | 62 | 34 | 29 | 43 | 133 | 75 | 661 | 520 | 191 | 1 | 2 | 28 | 16 |
 | 95 | [Lê Việt Lâm](https://www.worldcubeassociation.org/persons/2024LAML02) | 2120 | 82 | 110 | 81 | 169 | 161 | 116 | 67 | 150 | 168 | 477 | 282 | 197 | 1 | 2 | 28 | 30 |
 | 96 | [Nguyễn Khoa Điền](https://www.worldcubeassociation.org/persons/2022DIEN01) | 2134 | 36 | 48 | 50 | 216 | 161 | 116 | 6 | 150 | 168 | 780 | 146 | 197 | 1 | 2 | 28 | 30 |
-| 97 | [Nguyễn Ngọc Đức](https://www.worldcubeassociation.org/persons/2024DUCN03) | 2149 | 91 | 54 | 554 | 379 | 161 | 116 | 231 | 101 | 168 | 68 | 4 | 162 | 1 | 2 | 28 | 30 |
+| 97 | [Nguyễn Ngọc Đức](https://www.worldcubeassociation.org/persons/2024DUCN03) | 2150 | 91 | 54 | 554 | 379 | 161 | 116 | 231 | 101 | 168 | 68 | 4 | 163 | 1 | 2 | 28 | 30 |
 | 98 | [Võ Nguyên Phát](https://www.worldcubeassociation.org/persons/2020PHAT02) | 2155 | 65 | 71 | 111 | 408 | 161 | 116 | 63 | 150 | 168 | 32 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 99 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) | 2160 | 226 | 391 | 205 | 64 | 45 | 61 | 278 | 150 | 123 | 372 | 143 | 42 | 1 | 2 | 28 | 30 |
 | 100 | [Nguyễn Ngọc Thủy Tiên](https://www.worldcubeassociation.org/persons/2025TIEN01) | 2187 | 28 | 195 | 47 | 408 | 161 | 116 | 19 | 150 | 168 | 576 | 205 | 57 | 1 | 2 | 28 | 27 |

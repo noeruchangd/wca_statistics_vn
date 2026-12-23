@@ -1,7 +1,7 @@
 ## Average of 25
 
 *Note: 25 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -10,7 +10,7 @@
 | ---: | ---: | :--- | :--- |
 | 1 | 5.97 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | 6.16, 6.14, 6.23, 5.59, 8.16, 5.84, 5.33, 6.19, 5.32, 6.01, 5.89, 5.36, 7.86, 6.65, 5.71, 5.82, 4.66, 6.30, 6.56, 5.74, 5.75, 6.45, 5.71, 5.07, 6.71 |
 | 2 | 6.12 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 6.63, 6.42, 5.55, 5.40, 5.70, 8.07, 5.11, 5.40, 7.57, 6.92, 7.86, 5.97, 6.47, 6.25, 5.38, 5.56, 6.87, 6.53, 5.89, 6.74, 6.53, 5.40, 5.96, 5.40, 3.58 |
-| 3 | 6.78 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 6.32, 6.74, 8.24, 8.42, 5.99, 9.54, 6.44, 6.95, 10.05, 7.18, 6.46, 6.07, 6.66, 5.64, 6.52, 6.29, 6.17, 6.24, 7.75, 6.84, 7.26, 6.22, 6.72, 6.49, 6.46 |
+| 3 | 6.65 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 7.18, 6.46, 6.07, 6.66, 5.64, 6.52, 6.29, 6.17, 6.24, 7.75, 6.84, 7.26, 6.22, 6.72, 6.49, 6.46, 7.02, 6.84, 10.44, 6.93, 7.70, 6.53, 6.58, 6.45, 5.98 |
 | 4 | 6.79 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | 7.19, 6.52, 6.83, 7.02, 7.08, 7.00, 6.24, 5.74, 6.47, 7.19, 6.94, 7.68, 7.12, 6.72, 7.08, 6.93, 6.36, 6.13, 7.60, DNF, 5.55, 7.92, 6.34, 5.90, 6.32 |
 | 5 | 7.02 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) | 6.94, 7.62, 7.73, 6.71, 8.87, 6.36, 5.75, 5.90, 7.78, 6.38, 7.20, 6.99, 6.84, 7.00, 7.30, 7.31, 6.65, 7.19, 7.88, 6.79, 6.89, 7.56, 6.42, 7.37, 6.44 |
 | 6 | 7.09 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | 6.30, 7.58, 11.49, 7.73, 6.44, 6.09, 7.35, 6.94, 7.14, 8.40, 5.67, 9.66, 6.05, 6.46, 6.44, 5.86, 8.60, 7.51, 6.74, 6.62, 6.48, 6.48, 6.46, 9.41, 7.74 |

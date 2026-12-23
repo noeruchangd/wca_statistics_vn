@@ -1,7 +1,7 @@
 ## Medals to competitions ratio
 
 *Note: Only Vietnamese competitors included*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | Person | Medals | Competitions | Ratio |
 | ---: | :--- | ---: | ---: | ---: |
@@ -31,8 +31,8 @@
 | 24 | [Lê Hoàng Công Thành](https://www.worldcubeassociation.org/persons/2010LEHO01) | 9 | 5 | 1.80 |
 | 25 | [Nguyễn Hoàng Quân](https://www.worldcubeassociation.org/persons/2016QUAN01) | 23 | 13 | 1.77 |
 | 26 | [Nguyễn Hùng Khánh](https://www.worldcubeassociation.org/persons/2018KHAN34) | 5 | 3 | 1.67 |
-| 27 | [Đoàn Văn Danh](https://www.worldcubeassociation.org/persons/2015DANH01) | 11 | 7 | 1.57 |
-| 28 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 25 | 16 | 1.56 |
+| 27 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 28 | 17 | 1.65 |
+| 28 | [Đoàn Văn Danh](https://www.worldcubeassociation.org/persons/2015DANH01) | 11 | 7 | 1.57 |
 | 29 | [Nguyễn Văn Khánh](https://www.worldcubeassociation.org/persons/2022KHAN29) | 17 | 11 | 1.55 |
 
 

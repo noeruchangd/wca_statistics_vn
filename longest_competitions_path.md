@@ -1,12 +1,12 @@
 ## Longest competitions path
 
 *Note: Calculated as the sum of direct distance between subsequent competitions.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | Person | Distance |
 | ---: | :--- | ---: |
 | 1 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 123 735 km |
-| 2 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 69 414 km |
+| 2 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 69 852 km |
 | 3 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 55 790 km |
 | 4 | [Nguyễn Tài Đức](https://www.worldcubeassociation.org/persons/2010NGUY38) | 52 791 km |
 | 5 | [Vương Thiện Trung](https://www.worldcubeassociation.org/persons/2014TRUN01) | 51 298 km |
@@ -40,7 +40,7 @@
 | 33 | [Tony Nguyen](https://www.worldcubeassociation.org/persons/2020NGUY11) | 15 551 km |
 | 34 | [Duc Trung Mai](https://www.worldcubeassociation.org/persons/2010MAID01) | 15 543 km |
 | 35 | [James Trương](https://www.worldcubeassociation.org/persons/2018MINH14) | 14 958 km |
-| 36 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 14 510 km |
+| 36 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 14 533 km |
 | 37 | [Nguyễn Việt Quang](https://www.worldcubeassociation.org/persons/2017QUAN11) | 13 903 km |
 | 38 | [Ryan Le (Lê Đức Bình)](https://www.worldcubeassociation.org/persons/2022LEDU01) | 13 649 km |
 | 39 | [Nguyễn Trọng Bách](https://www.worldcubeassociation.org/persons/2017BACH05) | 13 642 km |
@@ -92,9 +92,9 @@
 | 85 | [Trần Anh Sơn](https://www.worldcubeassociation.org/persons/2018SONT03) | 3 821 km |
 | 86 | [Toan Do Cong](https://www.worldcubeassociation.org/persons/2010CONG02) | 3 570 km |
 | 87 | [Nguyễn Hoà Bình](https://www.worldcubeassociation.org/persons/2022BINH01) | 3 458 km |
-| 88 | [Thái Thiện Nhân](https://www.worldcubeassociation.org/persons/2026NHAN01) | 3 417 km |
-| 89 | [Vuong Gia Khang Nguyen](https://www.worldcubeassociation.org/persons/2026NGUY23) | 3 151 km |
-| 90 | [Rico Nguyen](https://www.worldcubeassociation.org/persons/2026NGUY24) | 3 151 km |
+| 88 | [Vuong Gia Khang Nguyen](https://www.worldcubeassociation.org/persons/2026NGUY23) | 3 436 km |
+| 89 | [Rico Nguyen](https://www.worldcubeassociation.org/persons/2026NGUY24) | 3 436 km |
+| 90 | [Thái Thiện Nhân](https://www.worldcubeassociation.org/persons/2026NHAN01) | 3 417 km |
 | 91 | [Nguyễn Hồ Nam](https://www.worldcubeassociation.org/persons/2017NAMN03) | 2 458 km |
 | 92 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | 2 392 km |
 | 93 | [Ngô Minh Đức](https://www.worldcubeassociation.org/persons/2019DUCN01) | 2 391 km |

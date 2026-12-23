@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -281,7 +281,7 @@
 | 3 | [Phạm Đăng Khoa](https://www.worldcubeassociation.org/persons/2022KHOA09) | **41.18** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 47.32, 50.87, 46.05, 41.18, 45.17 |
 | 4 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | **42.16** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 50.15, 44.11, 42.16, 53.20, 48.46 |
 | 5 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **43.54** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 50.02, 49.32, 1:00.29, 48.89, 43.54 |
-| 6 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **46.28** | [Temecula Valley Spring 2026](https://www.worldcubeassociation.org/competitions/TemeculaValleySpring2026) | 46.28, 47.59, 53.24, 1:00.34, 53.87 |
+| 6 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **45.65** | [Burbank Fall 2026](https://www.worldcubeassociation.org/competitions/BurbankFall2026) | 1:06.76, 45.65, 56.17, 59.13, 1:01.89 |
 | 7 | [Nguyễn Hoàng Hải](https://www.worldcubeassociation.org/persons/2022HAIN03) | **46.28** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 49.92, 46.58, 47.36, 46.28, 48.69 |
 | 8 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | **48.17** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 1:00.94, 57.71, 1:03.92, 48.17, 56.27 |
 | 9 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) | **48.55** | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 49.77, 50.97, 48.55, 52.92, 51.55 |

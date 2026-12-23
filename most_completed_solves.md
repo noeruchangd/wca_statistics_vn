@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Competition
@@ -45,19 +45,19 @@
 | 11 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | **1109** | 1143 |
 | 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **933** | 941 |
 | 13 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **919** | 961 |
-| 14 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | **844** | 860 |
-| 15 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **835** | 843 |
-| 16 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | **820** | 853 |
-| 17 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | **767** | 796 |
-| 18 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) | **766** | 773 |
-| 19 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | **764** | 774 |
-| 20 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | **747** | 755 |
+| 14 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | **853** | 886 |
+| 15 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | **844** | 860 |
+| 16 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **835** | 843 |
+| 17 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **792** | 813 |
+| 18 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | **767** | 796 |
+| 19 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) | **766** | 773 |
+| 20 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) | **764** | 774 |
 
 ### Year
 
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
-| 1 | 2026 | **27941** | 29175 |
+| 1 | 2026 | **28089** | 29328 |
 | 2 | 2024 | **27794** | 28805 |
 | 3 | 2025 | **17349** | 18066 |
 | 4 | 2023 | **15710** | 16203 |
@@ -80,18 +80,18 @@
 
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
-| 1 | 3x3x3 Cube | **52746** | 53800 |
-| 2 | 2x2x2 Cube | **28049** | 28777 |
-| 3 | 4x4x4 Cube | **16744** | 17215 |
+| 1 | 3x3x3 Cube | **52801** | 53855 |
+| 2 | 2x2x2 Cube | **28079** | 28807 |
+| 3 | 4x4x4 Cube | **16749** | 17220 |
 | 4 | 3x3x3 One-Handed | **16462** | 16884 |
-| 5 | Pyraminx | **10026** | 10308 |
+| 5 | Pyraminx | **10036** | 10318 |
 | 6 | 5x5x5 Cube | **8130** | 8326 |
 | 7 | Skewb | **7218** | 7421 |
-| 8 | Clock | **2806** | 3255 |
-| 9 | Megaminx | **2473** | 2555 |
-| 10 | Square-1 | **1804** | 1881 |
-| 11 | 6x6x6 Cube | **1713** | 1743 |
-| 12 | 7x7x7 Cube | **1362** | 1409 |
+| 8 | Clock | **2821** | 3272 |
+| 9 | Megaminx | **2493** | 2575 |
+| 10 | Square-1 | **1812** | 1891 |
+| 11 | 6x6x6 Cube | **1717** | 1747 |
+| 12 | 7x7x7 Cube | **1363** | 1411 |
 | 13 | 3x3x3 Blindfolded | **593** | 1715 |
 | 14 | Magic | **544** | 618 |
 | 15 | 3x3x3 Fewest Moves | **273** | 386 |

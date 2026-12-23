@@ -1,7 +1,7 @@
 ## Winned week count
 
 *Note: In other words it's the number of weeks when the given person got the fastest single in the given event.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -13,9 +13,9 @@
 | 3 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 20 |
 | 4 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | 14 |
 | 5 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | 11 |
-| 6 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | 11 |
-| 7 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) | 10 |
-| 8 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 10 |
+| 6 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 11 |
+| 7 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | 11 |
+| 8 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) | 10 |
 | 9 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | 9 |
 | 10 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 8 |
 | 11 | [Khang Tran](https://www.worldcubeassociation.org/persons/2016TRAN09) | 7 |
@@ -39,7 +39,7 @@
 | 4 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | 12 |
 | 5 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 11 |
 | 6 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 9 |
-| 7 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 8 |
+| 7 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 9 |
 | 8 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 7 |
 | 9 | [Viet Hoang Nguyen](https://www.worldcubeassociation.org/persons/2019NGUY14) | 7 |
 | 10 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | 7 |
@@ -66,7 +66,7 @@
 | 6 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | 10 |
 | 7 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 8 |
 | 8 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 7 |
-| 9 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 6 |
+| 9 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 7 |
 | 10 | [Viet Hoang Nguyen](https://www.worldcubeassociation.org/persons/2019NGUY14) | 6 |
 | 11 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) | 6 |
 | 12 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | 5 |
@@ -116,11 +116,11 @@
 | 6 | [Lê Trần Đức](https://www.worldcubeassociation.org/persons/2010LETR01) | 4 |
 | 7 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | 4 |
 | 8 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 4 |
-| 9 | [Nguyễn Thành Thái](https://www.worldcubeassociation.org/persons/2019THAI01) | 4 |
-| 10 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) | 4 |
-| 11 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 4 |
-| 12 | [Phan Tu Nghi](https://www.worldcubeassociation.org/persons/2010PHAN03) | 3 |
-| 13 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 3 |
+| 9 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 4 |
+| 10 | [Nguyễn Thành Thái](https://www.worldcubeassociation.org/persons/2019THAI01) | 4 |
+| 11 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) | 4 |
+| 12 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 4 |
+| 13 | [Phan Tu Nghi](https://www.worldcubeassociation.org/persons/2010PHAN03) | 3 |
 | 14 | [Dang Tran](https://www.worldcubeassociation.org/persons/2022TRAN27) | 3 |
 | 15 | [Thanh Minh Nguyen](https://www.worldcubeassociation.org/persons/2024NGUY10) | 3 |
 | 16 | [Nguyễn Hồ Nam](https://www.worldcubeassociation.org/persons/2017NAMN03) | 2 |
@@ -228,7 +228,7 @@
 | 4 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 8 |
 | 5 | [Novaleigh Bui](https://www.worldcubeassociation.org/persons/2017NGHI11) | 7 |
 | 6 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 6 |
-| 7 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 5 |
+| 7 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 6 |
 | 8 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 3 |
 | 9 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | 3 |
 | 10 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 3 |
@@ -258,13 +258,13 @@
 | 9 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 5 |
 | 10 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 5 |
 | 11 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | 4 |
-| 12 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 4 |
-| 13 | [Nghiêm Tuấn Hào](https://www.worldcubeassociation.org/persons/2012HAON01) | 3 |
-| 14 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 3 |
-| 15 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | 3 |
-| 16 | [Đào Bách Nguyên](https://www.worldcubeassociation.org/persons/2019NGUY05) | 3 |
-| 17 | [Bùi Gia Huy](https://www.worldcubeassociation.org/persons/2022HUYB01) | 3 |
-| 18 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 3 |
+| 12 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 4 |
+| 13 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 4 |
+| 14 | [Nghiêm Tuấn Hào](https://www.worldcubeassociation.org/persons/2012HAON01) | 3 |
+| 15 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 3 |
+| 16 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | 3 |
+| 17 | [Đào Bách Nguyên](https://www.worldcubeassociation.org/persons/2019NGUY05) | 3 |
+| 18 | [Bùi Gia Huy](https://www.worldcubeassociation.org/persons/2022HUYB01) | 3 |
 | 19 | [Nguyễn Đặng Minh Thọ](https://www.worldcubeassociation.org/persons/2022THON01) | 3 |
 | 20 | [Fiori Carloleone Tan Viet](https://www.worldcubeassociation.org/persons/2024VIET02) | 3 |
 
@@ -276,7 +276,7 @@
 | 2 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 11 |
 | 3 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | 10 |
 | 4 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | 8 |
-| 5 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 5 |
+| 5 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 6 |
 | 6 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) | 4 |
 | 7 | [Ngô Việt Kiên](https://www.worldcubeassociation.org/persons/2018KIEN02) | 4 |
 | 8 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 3 |
@@ -325,11 +325,11 @@
 | 1 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 8 |
 | 2 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) | 6 |
 | 3 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) | 5 |
-| 4 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | 3 |
-| 5 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | 3 |
-| 6 | [Phạm Anh Quân](https://www.worldcubeassociation.org/persons/2020QUAN01) | 3 |
-| 7 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 3 |
-| 8 | [Rico Nguyen](https://www.worldcubeassociation.org/persons/2026NGUY24) | 3 |
+| 4 | [Rico Nguyen](https://www.worldcubeassociation.org/persons/2026NGUY24) | 4 |
+| 5 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | 3 |
+| 6 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | 3 |
+| 7 | [Phạm Anh Quân](https://www.worldcubeassociation.org/persons/2020QUAN01) | 3 |
+| 8 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | 3 |
 | 9 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | 2 |
 | 10 | [James Trương](https://www.worldcubeassociation.org/persons/2018MINH14) | 2 |
 | 11 | [Nguyễn Duy Sơn](https://www.worldcubeassociation.org/persons/2020SONN01) | 2 |

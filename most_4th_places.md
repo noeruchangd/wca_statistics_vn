@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | 4th places | Person |
 | ---: | ---: | :--- |
@@ -33,25 +33,25 @@
 | 26 | 5 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) |
 | 27 | 5 | [Nguyễn Hồ Nam](https://www.worldcubeassociation.org/persons/2017NAMN03) |
 | 28 | 5 | [Nguyễn Duy Sơn](https://www.worldcubeassociation.org/persons/2020SONN01) |
-| 29 | 4 | [Nguyễn Đức Huy](https://www.worldcubeassociation.org/persons/2011NGUY18) |
-| 30 | 4 | [Trần Văn Thanh Tùng](https://www.worldcubeassociation.org/persons/2011TRAN08) |
+| 29 | 4 | [Trần Văn Thanh Tùng](https://www.worldcubeassociation.org/persons/2011TRAN08) |
+| 30 | 4 | [Nguyễn Đức Huy](https://www.worldcubeassociation.org/persons/2011NGUY18) |
 | 31 | 4 | [Hoàng Quang Khải](https://www.worldcubeassociation.org/persons/2022KHAI01) |
 | 32 | 4 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) |
 | 33 | 4 | [Nguyễn Trần Khánh Dương](https://www.worldcubeassociation.org/persons/2016DUON02) |
 | 34 | 4 | [Trần Hà Khang](https://www.worldcubeassociation.org/persons/2017KHAN46) |
-| 35 | 4 | [Lê Đại Vệ](https://www.worldcubeassociation.org/persons/2016VELE04) |
-| 36 | 4 | [Phan Tu Nghi](https://www.worldcubeassociation.org/persons/2010PHAN03) |
-| 37 | 4 | [Huỳnh Lê Thanh Tú](https://www.worldcubeassociation.org/persons/2016TUHU01) |
-| 38 | 3 | [Trần Hoàng Bảo Nam](https://www.worldcubeassociation.org/persons/2022NAMT03) |
-| 39 | 3 | [Trịnh Nguyên Anh](https://www.worldcubeassociation.org/persons/2010TRIN02) |
-| 40 | 3 | [Lê Hoàng Công Thành](https://www.worldcubeassociation.org/persons/2010LEHO01) |
-| 41 | 3 | [Trang Bảo Minh](https://www.worldcubeassociation.org/persons/2018MINH22) |
-| 42 | 3 | [Tran Minh Tuyen](https://www.worldcubeassociation.org/persons/2010TUYE01) |
-| 43 | 3 | [Lucas Mai](https://www.worldcubeassociation.org/persons/2025MAIL02) |
-| 44 | 3 | [Nghiêm Tuấn Hào](https://www.worldcubeassociation.org/persons/2012HAON01) |
-| 45 | 3 | [Đinh Minh Thông](https://www.worldcubeassociation.org/persons/2015THON02) |
-| 46 | 3 | [Nguyễn Phước Bảo Châu](https://www.worldcubeassociation.org/persons/2024CHAU05) |
-| 47 | 3 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 35 | 4 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 36 | 4 | [Lê Đại Vệ](https://www.worldcubeassociation.org/persons/2016VELE04) |
+| 37 | 4 | [Phan Tu Nghi](https://www.worldcubeassociation.org/persons/2010PHAN03) |
+| 38 | 4 | [Huỳnh Lê Thanh Tú](https://www.worldcubeassociation.org/persons/2016TUHU01) |
+| 39 | 3 | [Trần Hoàng Bảo Nam](https://www.worldcubeassociation.org/persons/2022NAMT03) |
+| 40 | 3 | [Trịnh Nguyên Anh](https://www.worldcubeassociation.org/persons/2010TRIN02) |
+| 41 | 3 | [Lê Hoàng Công Thành](https://www.worldcubeassociation.org/persons/2010LEHO01) |
+| 42 | 3 | [Trang Bảo Minh](https://www.worldcubeassociation.org/persons/2018MINH22) |
+| 43 | 3 | [Tran Minh Tuyen](https://www.worldcubeassociation.org/persons/2010TUYE01) |
+| 44 | 3 | [Lucas Mai](https://www.worldcubeassociation.org/persons/2025MAIL02) |
+| 45 | 3 | [Nghiêm Tuấn Hào](https://www.worldcubeassociation.org/persons/2012HAON01) |
+| 46 | 3 | [Đinh Minh Thông](https://www.worldcubeassociation.org/persons/2015THON02) |
+| 47 | 3 | [Nguyễn Phước Bảo Châu](https://www.worldcubeassociation.org/persons/2024CHAU05) |
 | 48 | 3 | [Trần Quốc Huy](https://www.worldcubeassociation.org/persons/2023HUYT01) |
 | 49 | 3 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) |
 | 50 | 3 | [Nguyễn An Phong](https://www.worldcubeassociation.org/persons/2018PHON02) |

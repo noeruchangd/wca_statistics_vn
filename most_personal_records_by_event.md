@@ -1,7 +1,7 @@
 ## Most personal records by event
 
 *Note: Counts how many personal records (single or average) a competitor achieved in each event.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 3x3x3 Cube
@@ -75,7 +75,7 @@
 | 5 | 17 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) |
 | 6 | 16 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) |
 | 7 | 16 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) |
-| 8 | 15 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 8 | 16 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
 | 9 | 14 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) |
 | 10 | 13 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) |
 
@@ -146,12 +146,12 @@
 | 1 | 18 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) |
 | 2 | 15 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) |
 | 3 | 14 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) |
-| 4 | 11 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 4 | 13 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
 | 5 | 11 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) |
 | 6 | 11 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) |
-| 7 | 9 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) |
-| 8 | 9 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) |
-| 9 | 9 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 7 | 10 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 8 | 9 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) |
+| 9 | 9 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) |
 | 10 | 8 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) |
 
 ### Pyraminx
@@ -176,8 +176,8 @@
 | 1 | 25 | [Mai Đức Nghĩa](https://www.worldcubeassociation.org/persons/2022NGHI01) |
 | 2 | 14 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) |
 | 3 | 14 | [Alex Pham](https://www.worldcubeassociation.org/persons/2022PHAM08) |
-| 4 | 13 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) |
-| 5 | 13 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 4 | 14 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 5 | 13 | [Nguyen Canh Tien Vinh](https://www.worldcubeassociation.org/persons/2022VINH01) |
 | 6 | 12 | [Nông Quốc Khánh](https://www.worldcubeassociation.org/persons/2022KHAN31) |
 | 7 | 12 | [Ngô Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2020HIEU01) |
 | 8 | 11 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) |

@@ -1,6 +1,6 @@
 ## Most finals
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | Finals | Person |
 | ---: | ---: | :--- |
@@ -20,14 +20,14 @@
 | 14 | 90 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) |
 | 15 | 88 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) |
 | 16 | 82 | [Dương Hữu Khang](https://www.worldcubeassociation.org/persons/2013KHAN06) |
-| 17 | 77 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) |
-| 18 | 72 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 17 | 77 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) |
+| 18 | 77 | [Trương Khánh Tùng](https://www.worldcubeassociation.org/persons/2018TUNG05) |
 | 19 | 72 | [Nguyễn An Phong](https://www.worldcubeassociation.org/persons/2018PHON02) |
-| 20 | 70 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) |
-| 21 | 69 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) |
-| 22 | 69 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) |
-| 23 | 67 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) |
-| 24 | 66 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 20 | 70 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) |
+| 21 | 70 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) |
+| 22 | 69 | [Trần Đình Anh](https://www.worldcubeassociation.org/persons/2019ANHT01) |
+| 23 | 69 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) |
+| 24 | 67 | [Đoàn Anh Dũng](https://www.worldcubeassociation.org/persons/2019DUNG04) |
 | 25 | 65 | [Ngan Tran](https://www.worldcubeassociation.org/persons/2016TRAN11) |
 | 26 | 62 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) |
 | 27 | 60 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) |

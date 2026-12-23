@@ -1,14 +1,14 @@
 ## Best medal collection from abroad by person
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | # | Person | Gold | Silver | Bronze | Total |
 | ---: | :--- | :--: | :--: | :--: | :--: |
 | 1 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **36** | 10 | 12 | 58 |
 | 2 | [Tomáš Nguyen](https://www.worldcubeassociation.org/persons/2014QUYN02) | **35** | 47 | 31 | 113 |
 | 3 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | **9** | 7 | 5 | 21 |
-| 4 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **6** | 12 | 7 | 25 |
+| 4 | [Khôi Minh Nguyễn](https://www.worldcubeassociation.org/persons/2022NGUY24) | **7** | 14 | 7 | 28 |
 | 5 | [Phạm Anh Khoa](https://www.worldcubeassociation.org/persons/2014KHOA01) | **4** | 0 | 4 | 8 |
 | 6 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **3** | 10 | 13 | 26 |
 | 7 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **1** | 7 | 6 | 14 |
@@ -21,7 +21,7 @@
 | 14 | [Nguyễn Trần Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2024HIEU04) | **1** | 0 | 0 | 1 |
 | 15 | [Quan Lập Văn](https://www.worldcubeassociation.org/persons/2026VANQ01) | **1** | 0 | 0 | 1 |
 | 16 | [Trần Mạnh Quân](https://www.worldcubeassociation.org/persons/2014QUAN02) | **1** | 0 | 0 | 1 |
-| 17 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | **0** | 4 | 5 | 9 |
+| 17 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | **0** | 4 | 6 | 10 |
 | 18 | [Tuan Nghia Duong](https://www.worldcubeassociation.org/persons/2010DUON01) | **0** | 2 | 2 | 4 |
 | 19 | [Phạm Đức Phước](https://www.worldcubeassociation.org/persons/2018PHUO05) | **0** | 2 | 1 | 3 |
 | 20 | [Trịnh Quang Dũng](https://www.worldcubeassociation.org/persons/2019DUNG01) | **0** | 2 | 0 | 2 |
