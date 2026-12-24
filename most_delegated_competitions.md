@@ -1,6 +1,6 @@
 ## Most delegated competitions
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | # | Delegated | Person | List on WCA |
 | ---: | ---: | :--- | :--: |

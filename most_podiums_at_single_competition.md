@@ -1,6 +1,6 @@
 ## Most podiums at a single competition
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | # | Podiums | Person |
 | ---: | ---: | :--- |
@@ -70,8 +70,8 @@
 | 64 | 4 | [Nguyễn Bảo Ngân](https://www.worldcubeassociation.org/persons/2014NGAN01) | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017/results/podiums) |
 | 65 | 4 | [Nguyễn Hồ Nam](https://www.worldcubeassociation.org/persons/2017NAMN03) | [Ho Chi Minh Open 2018](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2018/results/podiums) |
 | 66 | 4 | [Nguyễn Hồ Nam](https://www.worldcubeassociation.org/persons/2017NAMN03) | [Ho Chi Minh City Open 2019](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2019/results/podiums) |
-| 67 | 4 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026/results/podiums) |
-| 68 | 4 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026/results/podiums) |
+| 67 | 4 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026/results/podiums) |
+| 68 | 4 | [Nguyễn Hoàng Thiên Phú](https://www.worldcubeassociation.org/persons/2022PHUN01) | [Master Cube HCMC 2026](https://www.worldcubeassociation.org/competitions/MasterCubeHCMC2026/results/podiums) |
 | 69 | 4 | [Nguyễn Hữu Thông](https://www.worldcubeassociation.org/persons/2017THON01) | [Buon Me Thuot Cube Day 2018](https://www.worldcubeassociation.org/competitions/BuonMeThuotCubeDay2018/results/podiums) |
 | 70 | 4 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | [Ha Noi Cube Day 2015](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2015/results/podiums) |
 | 71 | 4 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | [Ha Noi Cube Day 2019](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2019/results/podiums) |
