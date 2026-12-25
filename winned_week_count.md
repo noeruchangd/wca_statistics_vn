@@ -1,7 +1,7 @@
 ## Winned week count
 
 *Note: In other words it's the number of weeks when the given person got the fastest single in the given event.*
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 
 ### 3x3x3 Cube
@@ -183,8 +183,8 @@
 
 | # | Person | Winned weeks |
 | ---: | :--- | ---: |
-| 1 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 9 |
-| 2 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 6 |
+| 1 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 10 |
+| 2 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | 7 |
 | 3 | [Lê Trần Đức](https://www.worldcubeassociation.org/persons/2010LETR01) | 1 |
 | 4 | [Nguyễn Duy Cương](https://www.worldcubeassociation.org/persons/2010NGUY26) | 1 |
 | 5 | [Phạm Thế Quyền](https://www.worldcubeassociation.org/persons/2010PHAM08) | 1 |

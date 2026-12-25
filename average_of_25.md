@@ -1,7 +1,7 @@
 ## Average of 25
 
 *Note: 25 consecutive official attempts are considered. Only people from top 200 single are taken into account.*
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 
 ### 3x3x3 Cube
@@ -98,7 +98,7 @@
 
 | # | Ao25 | Person | Times |
 | ---: | ---: | :--- | :--- |
-| 1 | 26.38 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 38, 35, 33, 32, 29, 27, 26, 24, DNF, 27, 24, 28, 24, 23, 25, 26, 25, 24, 25, 22, 23, 26, 24, 22, 24 |
+| 1 | 25.14 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | 32, 29, 27, 26, 24, DNF, 27, 24, 28, 24, 23, 25, 26, 25, 24, 25, 22, 23, 26, 24, 22, 24, 25, 24, 25 |
 
 ### 3x3x3 One-Handed
 

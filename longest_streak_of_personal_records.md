@@ -1,6 +1,6 @@
 ## Longest streak of competitions with a personal record done
 
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 | # | Competitions | Person | Started at | Ended at |
 | ---: | ---: | :--- | :--- | :--- |
@@ -11,8 +11,8 @@
 | 5 | 19 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017) | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
 | 6 | 18 | [Nguyễn Việt Hoàng](https://www.worldcubeassociation.org/persons/2010NGUY44) | [Hanoi Open 2010](https://www.worldcubeassociation.org/competitions/HanoiOpen2010) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |
 | 7 | 18 | [Nguyễn Mạnh Hưng](https://www.worldcubeassociation.org/persons/2018HUNG11) | [Ha Noi Open 2018](https://www.worldcubeassociation.org/competitions/HaNoiOpen2018) |  |
-| 8 | 17 | [Nguyễn An Phong](https://www.worldcubeassociation.org/persons/2018PHON02) | [Ha Noi Open 2018](https://www.worldcubeassociation.org/competitions/HaNoiOpen2018) | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
-| 9 | 17 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |  |
+| 8 | 18 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |  |
+| 9 | 17 | [Nguyễn An Phong](https://www.worldcubeassociation.org/persons/2018PHON02) | [Ha Noi Open 2018](https://www.worldcubeassociation.org/competitions/HaNoiOpen2018) | [Hanoi Winter 2026](https://www.worldcubeassociation.org/competitions/HanoiWinter2026) |
 | 10 | 17 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) | [Cube Against Cancer Hanoi 2026](https://www.worldcubeassociation.org/competitions/CubeAgainstCancerHanoi2026) |
 | 11 | 16 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | [Singapore Open 2017](https://www.worldcubeassociation.org/competitions/SingaporeOpen2017) | [Melbourne Mini Saturday 2022](https://www.worldcubeassociation.org/competitions/MelbourneMiniSaturday2022) |
 | 12 | 16 | [Nguyễn Xuân Đức](https://www.worldcubeassociation.org/persons/2017DUCN01) | [HCM Open 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhCityOpen2017) | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) |
@@ -25,16 +25,16 @@
 | 19 | 15 | [Bùi Hải Long](https://www.worldcubeassociation.org/persons/2020LONG01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |  |
 | 20 | 14 | [Mai Đức Nghĩa](https://www.worldcubeassociation.org/persons/2022NGHI01) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |
 | 21 | 14 | [Hồ Đức Minh](https://www.worldcubeassociation.org/persons/2022MINH04) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |
-| 22 | 14 | [Nguyễn Nam Phong](https://www.worldcubeassociation.org/persons/2024PHON03) | [NxN in Hanoi 2024](https://www.worldcubeassociation.org/competitions/NxNinHanoi2024) | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) |
-| 23 | 13 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | [Ho Chi Minh Open 2015](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2015) | [HCMC Pro League 2019](https://www.worldcubeassociation.org/competitions/HCMCProLeague2019) |
-| 24 | 13 | [Nguyễn Hoàng Quân](https://www.worldcubeassociation.org/persons/2016QUAN01) | [HCMC Spring Open 2016](https://www.worldcubeassociation.org/competitions/HCMCSpringOpen2016) |  |
-| 25 | 13 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | [HCMC Summer Open 2016](https://www.worldcubeassociation.org/competitions/HCMCSummerOpen2016) | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024) |
-| 26 | 13 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | [Ho Chi Minh Warm Up 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhWarmUp2017) | [All Welcome Adelaide 2024](https://www.worldcubeassociation.org/competitions/AllWelcomeAdelaide2024) |
-| 27 | 13 | [Ngô Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2020HIEU01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |  |
-| 28 | 13 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |
-| 29 | 13 | [Đặng Minh Hà](https://www.worldcubeassociation.org/persons/2022HADA01) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |
-| 30 | 13 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) | [Ho Chi Minh City Warm Up 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhCityWarmUp2022) |  |
-| 31 | 13 | [Nhâm Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2023DANG01) | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) |  |
+| 22 | 14 | [Nhâm Nguyễn Hải Đăng](https://www.worldcubeassociation.org/persons/2023DANG01) | [Hanoi Super Brain Zyo 2023](https://www.worldcubeassociation.org/competitions/HanoiSuperBrainZyo2023) |  |
+| 23 | 14 | [Nguyễn Nam Phong](https://www.worldcubeassociation.org/persons/2024PHON03) | [NxN in Hanoi 2024](https://www.worldcubeassociation.org/competitions/NxNinHanoi2024) | [Hanoi ChessNCube 2026](https://www.worldcubeassociation.org/competitions/HanoiChessNCube2026) |
+| 24 | 13 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | [Ho Chi Minh Open 2015](https://www.worldcubeassociation.org/competitions/HoChiMinhOpen2015) | [HCMC Pro League 2019](https://www.worldcubeassociation.org/competitions/HCMCProLeague2019) |
+| 25 | 13 | [Nguyễn Hoàng Quân](https://www.worldcubeassociation.org/persons/2016QUAN01) | [HCMC Spring Open 2016](https://www.worldcubeassociation.org/competitions/HCMCSpringOpen2016) |  |
+| 26 | 13 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | [HCMC Summer Open 2016](https://www.worldcubeassociation.org/competitions/HCMCSummerOpen2016) | [cubingHCM 3x3 Winter 2024](https://www.worldcubeassociation.org/competitions/cubingHCM3x3Winter2024) |
+| 27 | 13 | [Trung Tran](https://www.worldcubeassociation.org/persons/2017TRUN05) | [Ho Chi Minh Warm Up 2017](https://www.worldcubeassociation.org/competitions/HoChiMinhWarmUp2017) | [All Welcome Adelaide 2024](https://www.worldcubeassociation.org/competitions/AllWelcomeAdelaide2024) |
+| 28 | 13 | [Ngô Ngọc Hiếu](https://www.worldcubeassociation.org/persons/2020HIEU01) | [Ha Noi Cube Day 2020](https://www.worldcubeassociation.org/competitions/HaNoiCubeDay2020) |  |
+| 29 | 13 | [Nguyễn Đỗ Hoàng Giang](https://www.worldcubeassociation.org/persons/2022GIAN02) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |
+| 30 | 13 | [Đặng Minh Hà](https://www.worldcubeassociation.org/persons/2022HADA01) | [Ha Noi Summer 2022](https://www.worldcubeassociation.org/competitions/HaNoiSummer2022) |  |
+| 31 | 13 | [Nguyễn Thị Kim Nhã](https://www.worldcubeassociation.org/persons/2022NHAN01) | [Ho Chi Minh City Warm Up 2022](https://www.worldcubeassociation.org/competitions/HoChiMinhCityWarmUp2022) |  |
 | 32 | 12 | [Nguyễn Tài Đức](https://www.worldcubeassociation.org/persons/2010NGUY38) | [Hanoi Open 2010](https://www.worldcubeassociation.org/competitions/HanoiOpen2010) |  |
 | 33 | 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | [Ho Chi Minh Cubic 2014](https://www.worldcubeassociation.org/competitions/HoChiMinhCubic2014) | [Australian Nationals FMC 2023](https://www.worldcubeassociation.org/competitions/AustralianNationalsFMC2023) |
 | 34 | 12 | [Phạm Nguyễn Hoàng Duy](https://www.worldcubeassociation.org/persons/2016DUYP01) | [HCMC Spring Open 2016](https://www.worldcubeassociation.org/competitions/HCMCSpringOpen2016) | [Arena HCMC Spring 2026](https://www.worldcubeassociation.org/competitions/ArenaHCMCSpring2026) |

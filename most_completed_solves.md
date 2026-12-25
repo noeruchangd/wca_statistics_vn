@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 
 ### Competition
@@ -39,12 +39,12 @@
 | 5 | [Đặng Trần Diễn](https://www.worldcubeassociation.org/persons/2020DIEN01) | **1397** | 1479 |
 | 6 | [Nguyễn Tuấn Công](https://www.worldcubeassociation.org/persons/2016CONG01) | **1278** | 1316 |
 | 7 | [Hoàng Hà Thủy Tiên](https://www.worldcubeassociation.org/persons/2018TIEN05) | **1261** | 1265 |
-| 8 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1252** | 1323 |
+| 8 | [Nông Quốc Duy](https://www.worldcubeassociation.org/persons/2022DUYN02) | **1255** | 1326 |
 | 9 | [Nguyễn Ngọc Thịnh](https://www.worldcubeassociation.org/persons/2010NGUY33) | **1223** | 1251 |
 | 10 | [Lê Hà Phong](https://www.worldcubeassociation.org/persons/2017PHON07) | **1149** | 1162 |
 | 11 | [Trần Anh Quân](https://www.worldcubeassociation.org/persons/2018QUAN17) | **1109** | 1143 |
-| 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **933** | 941 |
-| 13 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **919** | 961 |
+| 12 | [Trần Đăng Quang](https://www.worldcubeassociation.org/persons/2014QUAN03) | **936** | 944 |
+| 13 | [Mai Đức Hòa](https://www.worldcubeassociation.org/persons/2020HOAM01) | **922** | 964 |
 | 14 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | **853** | 886 |
 | 15 | [Tu Pham](https://www.worldcubeassociation.org/persons/2016PHAM06) | **844** | 860 |
 | 16 | [Quan Trần Thanh Lương](https://www.worldcubeassociation.org/persons/2015LUON01) | **835** | 843 |
@@ -57,7 +57,7 @@
 
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
-| 1 | 2026 | **28089** | 29328 |
+| 1 | 2026 | **28105** | 29349 |
 | 2 | 2024 | **27794** | 28805 |
 | 3 | 2025 | **17349** | 18066 |
 | 4 | 2023 | **15710** | 16203 |
@@ -94,7 +94,7 @@
 | 12 | 7x7x7 Cube | **1363** | 1411 |
 | 13 | 3x3x3 Blindfolded | **593** | 1715 |
 | 14 | Magic | **544** | 618 |
-| 15 | 3x3x3 Fewest Moves | **273** | 386 |
+| 15 | 3x3x3 Fewest Moves | **289** | 407 |
 | 16 | Master Magic | **143** | 150 |
 | 17 | 3x3x3 Multi-Blind | **41** | 66 |
 | 18 | 3x3x3 With Feet | **35** | 47 |

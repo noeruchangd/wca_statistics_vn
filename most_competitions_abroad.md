@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 | # | Competitions | Person |
 | ---: | ---: | :--- |

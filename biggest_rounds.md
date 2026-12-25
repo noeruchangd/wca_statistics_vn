@@ -1,6 +1,6 @@
 ## Biggest rounds in Vietnam
 
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 
 ### 3x3x3 Cube
