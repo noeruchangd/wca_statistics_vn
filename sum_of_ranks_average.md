@@ -1,6 +1,6 @@
 ## Sum of national rankings (average)
 
-*Updated on 24 December 2026*
+*Updated on 25 December 2026*
 
 | # | Person | SoR | 333 | 222 | 444 | 555 | 666 | 777 | 333oh | sq1 | minx | pyram | skewb | clock | 444bf | 555bf | 333bf | 333fm |
 | ---: | :--- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
@@ -157,8 +157,8 @@
 | 151 | [Thomas Đặng Hoàng Thịnh](https://www.worldcubeassociation.org/persons/2023THIN01) | 2727 | 677 | 183 | 382 | 217 | 96 | 98 | 500 | 82 | 70 | 133 | 183 | 46 | 1 | 2 | 28 | 30 |
 | 152 | [Nguyễn Minh Phúc Hưng](https://www.worldcubeassociation.org/persons/2022HUNG09) | 2731 | 310 | 265 | 130 | 187 | 102 | 116 | 236 | 67 | 168 | 424 | 553 | 113 | 1 | 2 | 28 | 30 |
 | 153 | [Trương Quí Bảo](https://www.worldcubeassociation.org/persons/2019BAOT01) | 2734 | 297 | 473 | 86 | 91 | 161 | 116 | 540 | 150 | 168 | 337 | 133 | 122 | 1 | 2 | 28 | 30 |
-| 154 | [Nguyễn Bảo Ngân](https://www.worldcubeassociation.org/persons/2014NGAN01) | 2743 | 251 | 534 | 76 | 72 | 161 | 116 | 940 | 150 | 41 | 38 | 107 | 197 | 1 | 2 | 28 | 30 |
-| 155 | [Nguyễn Hoàng Thông Thái](https://www.worldcubeassociation.org/persons/2022THAI04) | 2743 | 158 | 180 | 137 | 171 | 161 | 116 | 393 | 150 | 168 | 599 | 275 | 175 | 1 | 2 | 28 | 30 |
+| 154 | [Nguyễn Hoàng Thông Thái](https://www.worldcubeassociation.org/persons/2022THAI04) | 2743 | 158 | 180 | 137 | 171 | 161 | 116 | 393 | 150 | 168 | 599 | 275 | 175 | 1 | 2 | 28 | 30 |
+| 155 | [Nguyễn Bảo Ngân](https://www.worldcubeassociation.org/persons/2014NGAN01) | 2743 | 251 | 534 | 76 | 72 | 161 | 116 | 940 | 150 | 41 | 38 | 107 | 197 | 1 | 2 | 28 | 30 |
 | 156 | [Trần Hà Khang](https://www.worldcubeassociation.org/persons/2017KHAN46) | 2768 | 138 | 117 | 66 | 139 | 161 | 116 | 123 | 150 | 168 | 780 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 157 | [Phạm Thế Quyền](https://www.worldcubeassociation.org/persons/2010PHAM08) | 2774 | 177 | 173 | 195 | 108 | 86 | 116 | 130 | 150 | 166 | 663 | 553 | 197 | 1 | 2 | 28 | 30 |
 | 158 | [Lê Hoàng Duy](https://www.worldcubeassociation.org/persons/2024DUYL01) | 2784 | 488 | 362 | 125 | 134 | 97 | 116 | 83 | 150 | 126 | 451 | 395 | 197 | 1 | 2 | 28 | 30 |

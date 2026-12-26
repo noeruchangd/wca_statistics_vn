@@ -1,6 +1,6 @@
 ## Competitions per year by person
 
-*Updated on 24 December 2026*
+*Updated on 25 December 2026*
 
 | # | Competitions per year | Competitions | Years | Person |
 | ---: | ---: | ---: | ---: | :--- |

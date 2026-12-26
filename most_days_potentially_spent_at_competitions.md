@@ -1,6 +1,6 @@
 ## Most days potentially spent at competitions
 
-*Updated on 24 December 2026*
+*Updated on 25 December 2026*
 
 | # | Days | Person | Competitions |
 | ---: | ---: | :--- | ---: |

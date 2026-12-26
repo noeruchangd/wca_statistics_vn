@@ -1,6 +1,6 @@
 ## Shortest amount of time to reach a milestone in competitions count
 
-*Updated on 24 December 2026*
+*Updated on 25 December 2026*
 
 
 ### 25 Competitions

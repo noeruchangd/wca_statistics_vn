@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 24 December 2026*
+*Updated on 25 December 2026*
 
 | # | 4th places | Person |
 | ---: | ---: | :--- |
